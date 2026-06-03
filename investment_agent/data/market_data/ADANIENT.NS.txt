@@ -1,0 +1,42 @@
+Here is the latest market data for **Adani Enterprises Limited (ADANIENT.NS)**:
+
+### Current Stock Price
+| Stock Symbol    | Current Price (INR) |
+|------------------|---------------------|
+| **ADANIENT.NS**  | 2286.00             |
+
+### Analyst Recommendations
+| Period      | Strong Buy | Buy | Hold | Sell | Strong Sell |
+|-------------|------------|-----|------|------|-------------|
+| 0m          | 0          | 2   | 0    | 0    | 0           |
+| -1m         | 0          | 2   | 0    | 0    | 0           |
+| -2m         | 0          | 2   | 0    | 0    | 0           |
+
+**Summary**: The analyst recommendations over the last three months show a consistent buy sentiment, with 2 buy ratings and no holds, sells, or strong sells, indicating a positive outlook for the stock.
+
+### Stock Fundamentals
+| Metric                     | Value                          |
+|----------------------------|--------------------------------|
+| **Company Name**           | Adani Enterprises Limited       |
+| **Sector**                 | Energy                         |
+| **Industry**               | Thermal Coal                   |
+| **Market Cap (INR)**      | 2,638,981,103,616              |
+| **P/E Ratio**              | 34.78                          |
+| **P/B Ratio**              | 5.53                           |
+| **Dividend Yield**         | 0.06%                          |
+| **EPS (INR)**              | 54.30                          |
+| **Beta**                   | 0.71                           |
+| **52-Week High (INR)**     | 3211.00                       |
+| **52-Week Low (INR)**      | 2025.00                       |
+
+### Recent Income Statements
+| Year/Period              | Total Revenue (INR)   | Gross Profit (INR) | Total Expenses (INR) | Net Income (INR)      | Diluted EPS (INR) |
+|--------------------------|-----------------------|---------------------|-----------------------|------------------------|--------------------|
+| Current Year (Latest)    | 977,110,800,000      | 304,172,500,000     | 872,679,900,000       | 70,990,000,000         | 60.55              |
+| Previous Year            | 963,161,500,000      | 311,488,400,000     | 873,032,800,000       | 32,407,800,000         | 27.24              |
+| 2 Years Ago              | 1,273,896,500,000    | 206,180,000,000     | 1,205,616,700,000     | 24,639,800,000         | 21.78              |
+| 3 Years Ago              | 693,043,600,000      | 80,166,000,000      | 664,414,800,000       | 7,765,600,000          | 7.06               |
+
+**Summary**: The recent income statements indicate solid revenue generation with a noteworthy increase in net income over the years, reflecting a strong performance trajectory for Adani Enterprises. The diluted EPS has significantly increased from 7.06 to 60.55 over the past four years, showcasing excellent growth.
+
+This data provides a comprehensive overview of the latest status and financial health of Adani Enterprises Limited.

@@ -1,0 +1,37 @@
+id,card_id,fee_type,fee_amount,waiver_spend_threshold,waiver_period,waiver_description
+1,1,joining,999,0,,No waiver on joining fee
+2,1,annual,999,200000,yearly,Waived on Rs 2L annual spend
+3,2,joining,2500,0,,No waiver on joining fee; Rs 2500 gift voucher on paying joining fee
+4,2,annual,2500,0,,No spend-based waiver; milestone benefits compensate
+5,3,joining,499,0,,Joining fee charged
+6,3,annual,499,200000,yearly,Waived on Rs 2L annual spend
+7,4,joining,0,0,,Lifetime free - no joining fee
+8,4,annual,0,0,,Lifetime free - no annual fee
+9,5,joining,500,0,,Joining fee charged; Rs 250 Flipkart voucher on first txn within 30 days
+10,5,annual,500,350000,yearly,Waived on Rs 3.5L annual spend
+11,6,joining,12500,0,,No waiver; Rs 12500 Luxe gift card on paying joining fee
+12,6,annual,12500,2500000,yearly,Waived on Rs 25L annual spend
+13,7,joining,6500,0,,No waiver; vouchers worth Rs 9000 on paying joining fee
+14,7,annual,3500,600000,yearly,Waived on Rs 6L annual spend
+15,8,joining,0,0,,Lifetime free - no joining fee
+16,8,annual,0,0,,Lifetime free - no annual fee
+17,9,joining,495,0,,Joining fee charged
+18,9,annual,495,40000,yearly,Waived on Rs 40000 annual spend
+19,10,joining,5000,0,,No waiver on joining fee
+20,10,annual,5000,0,,No spend-based annual fee waiver
+21,11,joining,1499,0,,No waiver; 1499 NeuCoins on first txn within 30 days
+22,11,annual,1499,300000,yearly,Waived on Rs 3L annual spend
+23,12,joining,499,0,,Joining fee charged
+24,12,annual,499,120000,yearly,Reversed on Rs 1.2L annual spend
+25,13,joining,999,0,,No waiver; Rs 1000 Amazon voucher on spending Rs 10000 in 30 days
+26,13,annual,999,200000,yearly,Reversed on Rs 2L annual spend
+27,14,joining,10000,0,,No waiver on joining fee
+28,14,annual,10000,500000,yearly,Waived on Rs 5L annual spend
+29,15,joining,499,0,,Joining fee charged
+30,15,annual,499,100000,yearly,Waived on Rs 1L annual spend
+31,16,joining,500,0,,Joining fee charged
+32,16,annual,500,125000,yearly,Waived on Rs 1.25L annual spend
+33,17,joining,1000,0,,Joining fee charged
+34,17,annual,1000,100000,yearly,Waived on Rs 1L annual spend
+35,18,joining,0,0,,Lifetime free - no joining fee
+36,18,annual,0,0,,Lifetime free - no annual fee

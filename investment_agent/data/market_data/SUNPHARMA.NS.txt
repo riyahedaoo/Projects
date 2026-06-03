@@ -1,0 +1,46 @@
+Here's the latest market data for Sun Pharmaceutical Industries Limited (SUNPHARMA.NS), including stock prices, analyst recommendations, stock fundamentals, and recent income statements.
+
+### Current Stock Price
+| Symbol         | Price (INR)  |
+|----------------|---------------|
+| SUNPHARMA.NS   | 1601.20       |
+
+### Analyst Recommendations
+| Recommendation  | Current (0m) | Previous (-1m) | Previous (-2m) | Previous (-3m) |
+|------------------|--------------|----------------|------------------|-----------------|
+| Strong Buy       | 10           | 8              | 7                | 7               |
+| Buy              | 21           | 21             | 22               | 22              |
+| Hold             | 3            | 4              | 4                | 4               |
+| Sell             | 2            | 2              | 0                | 0               |
+| Strong Sell      | 2            | 2              | 3                | 3               |
+
+### Stock Fundamentals
+| Metric                     | Value                        |
+|----------------------------|------------------------------|
+| Company Name               | Sun Pharmaceutical Industries Limited |
+| Sector                     | Healthcare                   |
+| Industry                   | Drug Manufacturers - Specialty & Generic |
+| Market Capitalization      | ₹3,841,807,089,664          |
+| Price-to-Earnings (P/E)   | 48.9963                      |
+| Price-to-Book (P/B)       | 5.3197                       |
+| Dividend Yield             | 1.0%                         |
+| Earnings Per Share (EPS)  | 43.37                        |
+| Beta                       | 0.313                        |
+| 52-Week High               | ₹1960.35                     |
+| 52-Week Low                | ₹1553.05                     |
+
+### Income Statements (Recent Data)
+| Year/Quarter | Total Revenue (INR) | Cost of Revenue (INR) | Gross Profit (INR) | Operating Income (INR) | Net Income (INR) |
+|---------------|---------------------|-----------------------|---------------------|------------------------|------------------|
+| Q4 2023       | 520,412,500,000     | 121,975,100,000       | 398,437,400,000     | 125,812,000,000        | 109,290,400,000  |
+| Q4 2022       | 477,584,500,000     | 120,696,600,000       | 356,887,900,000     | 104,680,300,000        | 95,763,800,000   |
+| Q1 2022       | 432,788,700,000     | 119,424,200,000       | 313,364,500,000     | 92,773,600,000         | 84,735,800,000   |
+| Q1 2021       | 384,264,200,000     | 103,515,400,000       | 280,748,800,000     | 81,000,200,000         | 32,727,300,000   |
+
+### Key Insights:
+- The current stock price of Sun Pharma is ₹1601.20.
+- Analyst recommendations show a strong support for buying the stock with a significant number of strong buy ratings and an overall positive outlook.
+- The fundamentals reflect a strong market position in the healthcare sector with a healthy revenue and profit growth trajectory.
+- Recent income statements indicate consistent revenue growth and improved profitability over the quarters.
+
+Feel free to ask if you need further information or analysis!

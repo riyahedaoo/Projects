@@ -1,0 +1,43 @@
+Here's the latest macro update for Axis Bank Limited (AXISBANK.NS):
+
+### Current Stock Price
+| Metric               | Value     |
+|---------------------|-----------|
+| Current Price       | ₹1051.00  |
+
+### Company Fundamentals
+| Metric                | Value                    |
+|----------------------|--------------------------|
+| Company Name         | Axis Bank Limited         |
+| Sector               | Financial Services        |
+| Industry             | Banks - Regional         |
+| Market Cap           | ₹3,260.71 billion        |
+| P/E Ratio            | 10.51                    |
+| P/B Ratio            | 1.68                     |
+| Dividend Yield       | 0.1%                     |
+| EPS                  | ₹89.57                   |
+| Beta                 | 0.476                    |
+| 52 Week High         | ₹1281.65                 |
+| 52 Week Low          | ₹933.50                  |
+
+### Recent Income Statement Highlights
+| Metric                                   | Recent Value    |
+|------------------------------------------|------------------|
+| Total Revenue                            | ₹848.91 billion  |
+| Net Interest Income                      | ₹563.38 billion  |
+| Interest Income                          | ₹1,273.74 billion|
+| Interest Expense                         | ₹710.36 billion  |
+| Net Income from Continuing Operations     | ₹280.55 billion  |
+| Basic EPS                                | ₹90.72           |
+| Diluted EPS                              | ₹90.18           |
+| Operating Expenses                       | ₹398.62 billion  |
+| Profit Before Tax                        | ₹367.22 billion  |
+| Income Tax Provision                     | ₹86.10 billion   |
+
+### Summary
+- Axis Bank is currently priced at ₹1051.00, with a market capitalization of approximately ₹3,260.71 billion.
+- The bank has a moderate P/E ratio of 10.51 and is yielding a dividend of 0.1%.
+- Recent performance shows a total revenue of ₹848.91 billion, with a net income of ₹280.55 billion, indicating strong operational efficiency.
+- The bank is trading well above its 52-week low of ₹933.50 and suggests resilience in its financial position.
+
+This overview encapsulates the latest macroeconomic metrics and highlights affecting Axis Bank.

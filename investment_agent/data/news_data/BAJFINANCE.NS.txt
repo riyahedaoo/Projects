@@ -1,0 +1,20 @@
+Here’s the latest stock update and market data for **Bajaj Finance (BAJFINANCE.NS)** summarized in tables:
+
+### Current Stock Price
+| Symbol          | Price (INR) |
+|-----------------|-------------|
+| BAJFINANCE.NS   | 876.0       |
+
+### Latest Company News
+| Date         | Title                                                                                   | Summary                                                                                                                                                                                                               | Source            |
+|--------------|-----------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
+| 2025-08-26    | As Indian bond buyers retreat, traders urge RBI to restore market calm                 | Indian bond traders are calling for central bank intervention as a sharp drop in institutional buying has pushed yields higher, threatening to stall monetary transmission.                                            | [Reuters](https://www.reuters.com/) |
+| 2025-07-25    | India's Bajaj Finance drops on asset quality woes, higher credit costs                 | Bajaj Finance fell as much as 6.4% due to ongoing stress in selected unsecured portfolios and limited room for net interest margin expansion. Analysts do not expect near-term growth.                                   | [Reuters](https://www.reuters.com/) |
+| 2025-07-24    | India's Bajaj Finance beats quarterly profit view on healthy loan growth               | Bajaj Finance reported a net profit rise of 20% to 47 billion rupees for Q2, with assets under management up 25%. Despite a good quarter for profitability, credit cost remained high.                               | [Reuters](https://www.reuters.com/) |
+
+### Summary
+- The current stock price of Bajaj Finance is **INR 876.0**.
+- Recent news highlights concerns regarding asset quality and higher credit costs affecting the stock negatively.
+- Despite these challenges, Bajaj Finance has shown a positive profit increase and healthy loan growth in recent quarterly results.
+
+This information provides a snapshot of Bajaj Finance's current market position and the key challenges it faces.

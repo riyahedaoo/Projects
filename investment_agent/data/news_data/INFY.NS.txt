@@ -1,0 +1,21 @@
+Here are the latest stock market data and news updates for INFY.NS (Infosys):
+
+### Current Stock Price
+| Stock Symbol | Price (INR) |
+|--------------|-------------|
+| INFY.NS     | 1525.80     |
+
+### Latest News Articles
+
+| Title                                                                                                                      | Summary                                                                                                                     | Publication Date          | Source                         |
+|----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|---------------------------|--------------------------------|
+| [Asian Equities Traded in the US as American Depositary Receipts Sharply Lower in Wednesday Trading](https://finance.yahoo.com/news/asian-equities-traded-us-american-143945522.html) | Asian equities traded in the US as American depositary receipts were sharply lower Wednesday morning.                      | August 27, 2025          | MT Newswires                  |
+| [Asian Equities Traded in the US as American Depositary Receipts Lower in Tuesday Trading](https://finance.yahoo.com/news/asian-equities-traded-us-american-143940409.html)      | Asian equities traded in the US as American depositary receipts were lower Tuesday morning, declining.                     | August 19, 2025          | MT Newswires                  |
+| [Execs use responsible AI to drive growth, prevent risks](https://www.ciodive.com/news/responsible-AI-drive-growth-prevent-risks-security-incidents/757922/)                       | Business leaders want to prevent further fallout as nearly all have experienced at least one problematic incident tied to AI. | August 19, 2025          | CIO Dive                       |
+
+### Summary
+- The current stock price of Infosys (INFY.NS) is ₹1525.80.
+- Recent news highlights a decline in Asian equities in the US, affecting American depositary receipts.
+- One article discusses the use of responsible AI by executives to drive growth and mitigate risks, citing findings from an Infosys survey.
+
+The overall market sentiment seems cautious, with notable declines in Asian equities impacting discussions around AI management.

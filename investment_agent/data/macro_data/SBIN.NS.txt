@@ -1,0 +1,40 @@
+Here is the latest macro update data for **State Bank of India (SBIN.NS)**:
+
+### Current Stock Price
+| Metric               | Value    |
+|----------------------|----------|
+| Current Price        | ₹808.40  |
+
+### Company Overview
+| Metric               | Value                       |
+|----------------------|-----------------------------|
+| Company Name         | State Bank of India        |
+| Sector               | Financial Services          |
+| Industry             | Banks - Regional           |
+| Market Capitalization | ₹7,462,033,293,312        |
+| P/E Ratio            | 9.78                        |
+| P/B Ratio            | 1.39                        |
+| Dividend Yield       | 1.97%                       |
+| Earnings Per Share   | ₹89.03                      |
+| Beta                 | 0.49                        |
+| 52-Week High         | ₹875.45                     |
+| 52-Week Low          | ₹680.00                     |
+
+### Income Statement Highlights
+| Metric                                       | FY 2023                 | FY 2022                   | FY 2021                  | FY 2020                  |
+|----------------------------------------------|-------------------------|---------------------------|--------------------------|--------------------------|
+| Net Income                                    | ₹775,613,371,000       | ₹670,846,661,000         | ₹556,481,728,000         | ₹353,738,798,000         |
+| Total Revenue                                 | ₹3,495,234,156,000     | ₹3,236,135,037,000       | ₹2,703,369,068,000       | ₹2,360,910,738,000       |
+| Net Interest Income                           | ₹1,899,944,498,000     | ₹1,794,524,642,000       | ₹1,608,637,634,000       | ₹1,337,783,419,000       |
+| Operating Expenses                            | ₹2,328,766,437,000     | ₹2,288,145,880,000       | ₹1,861,696,085,000       | ₹1,741,951,087,000       |
+| EPS (Basic)                                  | ₹86.91                  | ₹75.17                    | ₹62.35                   | ₹39.64                   |
+
+### Key Financial Ratios
+| Metric                     | FY 2023  |
+|----------------------------|----------|
+| Diluted EPS                | ₹86.91   |
+| Normalized Income          | ₹775,733,935,993.25 |
+| Dividend Yield             | 1.97%    |
+| Tax Provision              | ₹273,481,400,000  |
+
+This summary provides an overview of important financial metrics and performance indicators for State Bank of India, reflecting its current market presence and financial health.

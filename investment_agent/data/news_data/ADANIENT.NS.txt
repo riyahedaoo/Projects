@@ -1,0 +1,15 @@
+The latest stock update and news for **ADANIENT.NS (Adani Enterprises)** are summarized as follows:
+
+### Stock Price
+| Symbol      | Current Price (INR) |
+|------------|---------------------|
+| ADANIENT.NS | 2286.0              |
+
+### Recent Company News
+| Title                                                                             | Summary                                                                                                                                                                                                                      | Date                | Source         |
+|-----------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------|-----------------|
+| Adani's new copper smelter in India applies to become LME-listed brand            | Adani Enterprises has applied to become a listed copper-producing brand with the London Metal Exchange for its new copper smelter in Gujarat, which has an annual production capacity of 500,000 metric tons.                  | August 13, 2025     | Reuters         |
+| India's Adani, MetTube partner for copper tubes business                          | Adani is partnering with MetTube to produce copper tubes used in air conditioning, renewable energy, and smart construction applications, ensuring equal ownership and shared governance.                                   | July 24, 2025       | Reuters         |
+| Wilmar to become AWL Agri majority shareholder                                     | The Singapore group Wilmar has acquired more shares in the Indian business, gaining a majority stake.                                                                                                                      | July 18, 2025       | Just Food       |
+
+In summary, the stock price of Adani Enterprises is currently at ₹2286. The company is actively pursuing new ventures, including a significant copper smelter project and a partnership with MetTube for copper tube production, while also witnessing changes in ownership in its related ventures.

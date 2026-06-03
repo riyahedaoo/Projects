@@ -1,0 +1,34 @@
+Here's the latest macro update data for Adani Enterprises Limited (ADANIENT.NS):
+
+### Current Stock Price:
+| Metric         | Value      |
+|----------------|------------|
+| Price          | ₹2286.00   |
+
+### Company Fundamentals:
+| Metric                 | Value              |
+|------------------------|--------------------|
+| Company Name           | Adani Enterprises Limited |
+| Sector                 | Energy             |
+| Industry               | Thermal Coal       |
+| Market Capitalization   | ₹2.64 Trillion     |
+| PE Ratio               | 34.78              |
+| PB Ratio               | 5.53               |
+| Dividend Yield         | 0.06               |
+| EPS                    | 54.3               |
+| Beta                   | 0.71               |
+| 52-Week High           | ₹3211.00           |
+| 52-Week Low            | ₹2025.00           |
+
+### Income Statements (Selected Recent Periods):
+| Metric                                  | Most Recent Quarter   | Previous Quarter  | Two Quarters Ago  |
+|-----------------------------------------|------------------------|--------------------|--------------------|
+| Total Revenue                           | ₹977.11 Billion        | ₹963.16 Billion     | ₹1273.90 Billion    |
+| Gross Profit                            | ₹304.17 Billion        | ₹311.49 Billion     | ₹206.18 Billion      |
+| EBITDA                                  | ₹195.78 Billion        | ₹116.87 Billion     | ₹86.77 Billion       |
+| Net Income From Continuing Operations    | ₹71.12 Billion         | ₹32.40 Billion      | ₹24.55 Billion       |
+| Diluted EPS                             | ₹60.55                 | ₹27.24              | ₹21.78              |
+| Total Expenses                          | ₹872.68 Billion        | ₹873.03 Billion     | ₹1205.62 Billion     |
+
+### Summary:
+Adani Enterprises is currently trading at ₹2286. The company's market capitalization stands at ₹2.64 trillion with a PE ratio of 34.78. Recent earnings indicate a total revenue of ₹977.11 billion with significant growth in net income to ₹71.12 billion. The diluted EPS reported is ₹60.55. Overall, the latest results reflect a robust performance within the energy sector despite market fluctuations.

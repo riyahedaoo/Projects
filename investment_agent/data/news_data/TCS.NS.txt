@@ -1,0 +1,20 @@
+Here's the latest stock update and news summary for Tata Consultancy Services (TCS.NS):
+
+### Current Stock Price:
+| Stock Symbol | Current Price (INR) |
+|--------------|----------------------|
+| TCS.NS       | 3157.0               |
+
+### Latest News Headlines:
+| Date       | Title                                                                                     | Summary                                                                                           | Source                                               |
+|------------|-------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|-----------------------------------------------------|
+| 2025-08-26 | [India's TCS forms AI-focused unit and names insider Kapur as head, company memo shows](https://finance.yahoo.com/news/indias-tcs-names-amit-kapur-123216309.html) | TCS has established a new AI unit, appointing Amit Kapur as head. This follows a recent announcement of job cuts, indicating a shift towards AI integration in operations. | Reuters                                              |
+| 2025-08-21 | [Finland’s Kesko selects TCS as IT partner](https://www.retail-insight-network.com/news/kesko-tcs-it-partner/)                     | TCS has been chosen as an IT partner by Kesko to enhance their digital services and support growth. | Retail Insight Network                               |
+| 2025-08-14 | [Cognizant to hike wages of 80% employees in November after three-month delay](https://finance.yahoo.com/news/cognizant-hike-wages-80-employees-080808033.html) | Cognizant announced delayed wage hikes for around 80% of its employees, citing macroeconomic factors. | Reuters                                              |
+
+### Summary:
+- TCS is focusing on AI with the creation of a new department headed by Amit Kapur. This move follows a significant job reduction announcement, demonstrating a shift in strategy towards embracing AI technologies.
+- TCS has secured a new partnership with Finland's Kesko, which aims to enhance their operations and digital capabilities.
+- In related industry news, Cognizant is delaying wage increases, indicating potential economic pressures in the IT sector.
+
+These developments highlight TCS's proactive approach in the evolving tech landscape while also reflecting the challenges within the sector.

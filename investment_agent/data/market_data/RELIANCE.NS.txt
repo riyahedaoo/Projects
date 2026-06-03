@@ -1,0 +1,63 @@
+
+Running:
+ - get_current_stock_price(symbol=RELIANCE.NS)
+ - get_analyst_recommendations(symbol=RELIANCE.NS)
+ - get_stock_fundamentals(symbol=RELIANCE.NS)
+ - get_income_statements(symbol=RELIANCE.NS)
+
+### Latest Market Data for RELIANCE.NS
+
+| Metric                | Value       |
+|-----------------------|-------------|
+| Current Stock Price   | ₹1383.80    |
+
+### Analyst Recommendations Summary
+
+#### Current Month (0 Month)
+| Recommendation | Count |
+|----------------|-------|
+| Strong Buy     | 12    |
+| Buy            | 20    |
+| Hold           | 1     |
+| Sell           | 1     |
+| Strong Sell    | 1     |
+
+#### Previous Month (-1 Month)
+| Recommendation | Count |
+|----------------|-------|
+| Strong Buy     | 12    |
+| Buy            | 19    |
+| Hold           | 1     |
+| Sell           | 1     |
+| Strong Sell    | 1     |
+
+### Stock Fundamentals Summary
+
+| Metric                   | Value                        |
+|--------------------------|------------------------------|
+| Company Name             | Reliance Industries Limited   |
+| Sector                   | Energy                       |
+| Industry                 | Oil & Gas Refining & Marketing|
+| Market Capitalization     | ₹18,726,273,417,216         |
+| P/E Ratio               | 19.26                        |
+| P/B Ratio               | 2.22                         |
+| Dividend Yield           | 0.40%                        |
+| EPS                      | ₹60.24                       |
+| Beta                     | 0.218                        |
+| 52-Week High            | ₹1551.00                     |
+| 52-Week Low             | ₹1114.85                     |
+
+### Recent Income Statements Summary
+
+| Metric                                                                | 2023-03-01       | 2022-12-01       | 2022-06-01       | 2022-03-01       |
+|-----------------------------------------------------------------------|------------------|------------------|------------------|------------------|
+| Total Revenue                                                         | ₹9,646,930,000,000 | ₹9,010,640,000,000 | ₹8,778,350,000,000 | ₹6,959,630,000,000 |
+| Cost of Revenue                                                       | ₹6,828,250,000,000 | ₹6,361,750,000,000 | ₹6,718,980,000,000 | ₹5,316,780,000,000 |
+| Gross Profit                                                          | ₹2,818,680,000,000 | ₹2,648,890,000,000 | ₹2,059,370,000,000 | ₹1,642,850,000,000 |
+| Operating Income                                                      | ₹1,123,080,000,000 | ₹1,114,010,000,000 | ₹1,020,150,000,000 | ₹787,630,000,000   |
+| Net Income From Continuing Operations                                 | ₹696,480,000,000   | ₹696,210,000,000   | ₹667,020,000,000   | ₹607,050,000,000   |
+| Total Expenses                                                        | ₹8,523,850,000,000 | ₹7,896,630,000,000 | ₹7,758,200,000,000 | ₹6,172,000,000,000 |
+| EBITDA                                                                | ₹1,834,220,000,000 | ₹1,786,770,000,000 | ₹1,533,070,000,000 | ₹1,263,740,000,000 |
+| Diluted EPS                                                          | ₹51.47            | ₹51.45            | ₹49.295           | ₹45.43            |
+
+This summary provides a comprehensive view of the latest market data, analyst recommendations, fundamental metrics, and recent income statements for Reliance Industries Limited (RELIANCE.NS). If you have any specific area you would like to deep dive into or need further breakdown, let me know!

@@ -1,0 +1,42 @@
+Here’s the latest macro update data for **ICICI Bank Limited (ICICIBANK.NS)** summarized:
+
+### Current Stock Price
+- **Price**: ₹1415.0
+
+### Company Overview
+| Attribute               | Value                       |
+|-------------------------|-----------------------------|
+| Company Name            | ICICI Bank Limited           |
+| Sector                  | Financial Services           |
+| Industry                | Banks - Regional            |
+| Market Capitalization    | ₹10,104.30 billion          |
+| P/E Ratio               | 37.30                       |
+| P/B Ratio               | 3.06                        |
+| Dividend Yield          | 0.78%                       |
+| EPS                     | ₹73.52                      |
+| Beta                    | 0.495                       |
+| 52-Week High            | ₹1500.0                     |
+| 52-Week Low             | ₹1186.0                     |
+
+### Income Statements Overview
+#### Recent Income Data
+- **Most Recent Year Ending**: 
+  - Net Income: ₹510.29 billion
+  - Net Interest Income: ₹973.04 billion
+  - Total Revenue: ₹2,055.59 billion
+  - Diluted EPS: ₹71.14
+  - Basic EPS: ₹72.41
+
+| Year Ending             | 2023 (Latest)              | 2022                          | 2021                          | 2020                          |
+|-------------------------|----------------------------|-------------------------------|-------------------------------|-------------------------------|
+| Net Income              | ₹510.29 billion            | ₹442.56 billion               | ₹340.37 billion               | ₹251.10 billion               |
+| Net Interest Income      | ₹973.04 billion            | ₹854.08 billion               | ₹705.23 billion               | ₹542.40 billion               |
+| Total Revenue           | ₹2,055.59 billion          | ₹1,612.10 billion             | ₹1,341.89 billion             | ₹1,163.64 billion             |
+| Diluted EPS             | ₹71.14                     | ₹61.96                        | ₹47.84                        | ₹35.44                        |
+
+### Summary
+ICICI Bank is currently trading at ₹1415 with a market cap of approximately ₹10.1 trillion. The bank has shown strong financial performance, with a year-over-year increase in both net income and total revenue. The P/E ratio suggests the stock is relatively expensive compared to earnings, while the P/B ratio indicates healthy asset valuation. 
+
+The company also has a stable dividend yield and good returns on equity, reflecting solid management performance.
+
+This summary captures the latest available data for ICICI Bank Limited.

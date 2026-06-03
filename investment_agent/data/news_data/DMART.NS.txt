@@ -1,0 +1,16 @@
+Here is the latest stock update and news summary for DMART.NS:
+
+### Current Stock Price
+| Symbol   | Price  |
+|---------|--------|
+| DMART.NS | 4725.0 |
+
+### Latest News
+1. **Trending Tickers: Uber, Entain, LVMH, Dmart**
+   - **Published**: October 14, 2024
+   - **Summary**: The news discusses the latest updates regarding trending stocks including DMART. 
+   - **Source**: [Yahoo Finance UK](http://uk.finance.yahoo.com/)
+   - [Read more here](https://uk.finance.yahoo.com/news/uber-entain-lvmh-dmart-trending-tickers-102910108.html).
+
+### Summary
+The current stock price of DMART.NS is 4725.0. The latest news highlights that DMART is among the trending stocks, alongside major companies like Uber and LVMH, emphasizing its relevance in the market.

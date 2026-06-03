@@ -1,0 +1,38 @@
+Here's the latest macro update for ITC Limited (ticker: ITC.NS):
+
+### Current Stock Price
+| Metric            | Value      |
+|-------------------|------------|
+| Current Price     | ₹403.35    |
+
+### Company Overview
+| Metric              | Value                            |
+|---------------------|----------------------------------|
+| Company Name        | ITC Limited                      |
+| Sector              | Consumer Defensive               |
+| Industry            | Tobacco                          |
+| Market Cap          | ₹5,052.64 billion                |
+| P/E Ratio           | 21.28                            |
+| P/B Ratio           | 7.21                             |
+| Dividend Yield      | 3.89%                            |
+| EPS                 | ₹15.93                           |
+| Beta                | 0.057                            |
+| 52-Week High        | ₹528.5                           |
+| 52-Week Low         | ₹390.15                          |
+
+### Income Statement Overview (Latest Period)
+| Metric                                          | Value (Latest FY)          |
+|-------------------------------------------------|-----------------------------|
+| Total Revenue                                   | ₹746.53 billion             |
+| Gross Profit                                    | ₹422.77 billion             |
+| Operating Income                                | ₹241.93 billion             |
+| EBITDA                                          | ₹289.23 billion             |
+| Net Income                                      | ₹347.47 billion             |
+| Total Expenses                                  | ₹504.60 billion             |
+| Diluted EPS                                     | ₹27.75                      |
+| Net Income From Continuing Operations           | ₹200.36 billion             |
+
+### Summary:
+ITC Limited is currently trading at ₹403.35. The company falls under the consumer defensive sector, primarily in the tobacco industry, with a robust market capitalization of ₹5,052.64 billion. The company's P/E ratio is 21.28, indicating a moderate valuation level compared to its earnings, alongside a P/B ratio of 7.21.
+
+The latest income statement reflects a solid revenue of ₹746.53 billion and net income of ₹347.47 billion, showing healthy profitability. The company also provides a dividend yield of 3.89%, appealing to income-focused investors. Overall, ITC appears resilient within its industry, although its stock is currently below its 52-week high of ₹528.5.

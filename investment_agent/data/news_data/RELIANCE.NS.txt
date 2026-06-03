@@ -1,0 +1,19 @@
+Here is a summary of the latest stock update and market news for **Reliance Industries (RELIANCE.NS)**:
+
+### Current Stock Price
+| Symbol       | Current Price |
+|--------------|---------------|
+| RELIANCE.NS | ₹1383.80      |
+
+### Latest News
+| Title                                                                   | Summary                                                                                                     | Date                | Source                  |
+|-------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|---------------------|-------------------------|
+| Asia to dominate worldwide urea capacity additions through 2030        | The FSU follows next and is set to witness considerable urea capacity additions of 13.79mtpa during the outlook period. | August 22, 2025     | [Energy Monitor](https://www.energymonitor.ai/analyst-comment/asia-dominate-worldwide-urea-capacity-2030/) |
+| India's Russian oil imports dip in July, skips LatAm supply, data shows | India's Russian oil imports declined 24.5% in July after previous highs, likely to slow further in August. | August 19, 2025     | [Reuters](https://uk.finance.yahoo.com/news/indias-russian-oil-imports-dip-133902114.html) |
+| Reliance enters joint venture with Naturedge Beverages                   | Reliance's consumer arm announced a joint venture focusing on herbal-natural beverages to expand its offerings. | August 19, 2025     | [Just Drinks](https://www.just-drinks.com/news/reliance-consumer-products-naturedge-jv/) |
+
+### Summary
+- The current stock price of Reliance Industries is ₹1383.80.
+- Recent news highlights include a drop in Indian Russian oil imports and Reliance's new joint venture with Naturedge Beverages aimed at expanding their beverage category. 
+
+This data captures the key points from the latest financial reporting and market movements concerning Reliance Industries.

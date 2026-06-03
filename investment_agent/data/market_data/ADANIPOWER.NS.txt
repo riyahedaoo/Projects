@@ -1,0 +1,46 @@
+Here is the latest market data, analyst recommendations, stock fundamentals, and recent income statements for **Adani Power Limited (ADANIPOWER.NS)**.
+
+### Current Market Price
+- **Stock Price**: ₹593.95
+
+### Analyst Recommendations
+| Recommendation  | Current Month | Previous Month | 2 Months Ago |
+|-----------------|----------------|----------------|--------------|
+| Strong Buy      | 0              | 0              | 0            |
+| Buy             | 3              | 3              | 3            |
+| Hold            | 0              | 0              | 0            |
+| Sell            | 0              | 0              | 0            |
+| Strong Sell     | 0              | 0              | 0            |
+
+- **Summary**: Analysts are generally positive about Adani Power, with 3 buy ratings and no sell or hold recommendations.
+
+### Stock Fundamentals
+| Metric                 | Value                |
+|------------------------|----------------------|
+| Company Name           | Adani Power Limited   |
+| Sector                 | Utilities            |
+| Industry               | Utilities - Independent Power Producers |
+| Market Capitalization   | ₹2,290,829,492,224   |
+| PE Ratio               | -266.35              |
+| PB Ratio               | 4.07                 |
+| Dividend Yield         | N/A                  |
+| EPS                    | ₹31.2                |
+| Beta                   | 0.25                 |
+| 52-Week High          | ₹684.45              |
+| 52-Week Low           | ₹432.00              |
+
+### Recent Income Statements
+| Fiscal Period                  | 2023 Q1                | 2022 Q1               | 2021 Q1               | 2020 Q1               |
+|--------------------------------|-----------------------|-----------------------|-----------------------|-----------------------|
+| Total Revenue                  | ₹561,318,200,000      | ₹500,510,700,000      | ₹380,230,300,000      | ₹276,549,000,000      |
+| Cost of Revenue                | ₹324,903,600,000      | ₹302,927,300,000      | ₹271,885,200,000      | ₹168,232,000,000      |
+| Gross Profit                   | ₹236,414,600,000      | ₹197,583,400,000      | ₹108,345,100,000      | ₹108,317,000,000      |
+| Operating Income               | ₹177,547,200,000      | ₹147,474,600,000      | ₹66,082,900,000       | ₹71,723,400,000       |
+| Net Income                     | ₹129,387,700,000      | ₹208,287,900,000      | ₹107,266,400,000      | ₹49,115,800,000       |
+| Diluted EPS                    | ₹32.32                | ₹51.62                | ₹24.57                | ₹9.63                 |
+
+### Summary of Income Statements
+- The company has shown a steady increase in total revenue over the past four quarters. The gross profit also increased significantly in the latest quarter compared to previous years.
+- However, the net income has fluctuated, with a notable decrease in 2023 compared to 2022, while still being positive.
+
+This summarized data serves as a brief overview of Adani Power's market performance and financial health.

@@ -1,0 +1,43 @@
+Here is the latest market data and a detailed overview for Avenue Supermarts Limited (DMART.NS):
+
+### Current Stock Price
+| Metric           | Value   |
+|------------------|---------|
+| Stock Price      | 4725.00 |
+
+### Analyst Recommendations
+| Recommendation Type | Count |
+|---------------------|-------|
+| Strong Buy          | 2     |
+| Buy                 | 8     |
+| Hold                | 10    |
+| Sell                | 7     |
+| Strong Sell         | 4     |
+
+### Stock Fundamentals
+| Metric                  | Value                   |
+|-------------------------|-------------------------|
+| Company Name            | Avenue Supermarts Limited |
+| Sector                  | Consumer Defensive       |
+| Industry                | Discount Stores          |
+| Market Cap              | ₹3,074,713,452,544     |
+| P/E Ratio               | 90.40                   |
+| P/B Ratio               | 14.34                   |
+| Dividend Yield          | N/A                     |
+| EPS                     | 41.50                   |
+| Beta                    | 0.43                    |
+| 52 Week High            | 5484.85                 |
+| 52 Week Low             | 3340.00                 |
+
+### Recent Income Statements
+| Period      | Total Revenue | Gross Profit | Operating Income | Net Income       | Diluted EPS |
+|-------------|---------------|---------------|-------------------|-------------------|-------------|
+| Q1 2023     | ₹593,580,500,000 | ₹88,063,500,000 | ₹36,178,100,000   | ₹27,080,200,000   | 41.50       |
+| Q1 2022     | ₹507,888,300,000 | ₹75,142,900,000 | ₹33,730,100,000   | ₹25,361,700,000   | 38.93       |
+| Q1 2021     | ₹427,353,800,000 | ₹63,214,700,000 | ₹29,999,000,000   | ₹23,785,100,000   | 36.49       |
+| Q1 2020     | ₹308,852,100,000 | ₹44,610,100,000 | ₹20,042,700,000   | ₹14,925,500,000   | 22.86       |
+
+### Summary
+Avenue Supermarts Limited (DMART.NS) is a leading player in the consumer defensive sector, specifically in the discount store industry. With a stable stock price of 4725.00 and a robust market capitalization, the stock has received mixed analyst recommendations, indicating a healthy debate on its future performance. The recent income statements reflect continuing growth in total revenue and net income, showcasing the company's ongoing operational success.
+
+This comprehensive data should aid in understanding DMART's current market position and future prospects.

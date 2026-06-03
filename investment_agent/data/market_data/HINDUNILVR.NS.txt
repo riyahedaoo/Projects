@@ -1,0 +1,42 @@
+Here is the latest market data and financial summary for Hindustan Unilever Limited (HINDUNILVR.NS):
+
+### Current Market Data
+- **Stock Price**: ₹2692.70
+
+### Analyst Recommendations
+| Period      | Strong Buy | Buy | Hold | Sell | Strong Sell |
+|-------------|------------|-----|------|------|-------------|
+| Current     | 12         | 17  | 8    | 1    | 1           |
+| 1 Month Ago | 12         | 15  | 9    | 1    | 2           |
+| 2 Months Ago| 12         | 13  | 11   | 1    | 2           |
+| 3 Months Ago| 12         | 13  | 11   | 1    | 2           |
+
+### Stock Fundamentals
+| Metric                | Value                    |
+|-----------------------|--------------------------|
+| Company Name          | Hindustan Unilever Limited|
+| Sector                | Consumer Defensive        |
+| Industry              | Household & Personal Products |
+| Market Capitalization | ₹6,326,741,106,688      |
+| P/E Ratio             | 52.53                    |
+| P/B Ratio             | 12.81                    |
+| Dividend Yield        | 1.78%                    |
+| EPS                   | ₹46.04                   |
+| Beta                  | 0.37                     |
+| 52 Week High          | ₹3035.00                 |
+| 52 Week Low           | ₹2136.00                 |
+
+### Recent Income Statements
+The recent income statements offer insight into the company's financial performance over the latest periods:
+
+| Metric                                       | Q4 2023 (Tentative) | Q4 2022 | Q4 2021 | Q4 2020 |
+|----------------------------------------------|----------------------|---------|---------|---------|
+| Total Revenue                                | ₹622,880,000,000    | ₹609,660,000,000 | ₹595,490,000,000 | ₹515,480,000,000 |
+| Cost of Revenue                              | ₹318,590,000,000    | ₹308,920,000,000 | ₹327,190,000,000 | ₹265,870,000,000 |
+| Gross Profit                                 | ₹304,290,000,000    | ₹300,740,000,000 | ₹268,300,000,000 | ₹249,610,000,000 |
+| Operating Income                             | ₹134,960,000,000    | ₹134,470,000,000 | ₹130,100,000,000 | ₹117,660,000,000 |
+| EBITDA                                       | ₹161,730,000,000    | ₹154,760,000,000 | ₹146,100,000,000 | ₹130,860,000,000 |
+| Net Income                                   | ₹106,490,000,000    | ₹102,770,000,000 | ₹101,200,000,000 | ₹88,790,000,000 |
+| Diluted EPS                                  | ₹45.32               | ₹43.74  | ₹43.07  | ₹37.79  |
+
+This comprehensive summary encapsulates the essential market, analyst, and financial data for Hindustan Unilever Limited.

@@ -1,0 +1,42 @@
+Here is the latest macro update for **Asian Paints Limited (ASIANPAINT.NS)** summarized in a structured format:
+
+### Current Stock Price
+- **Price**: ₹2493.00
+
+### Company Fundamentals
+| **Metric**         | **Value**                |
+|-------------------|-------------------------|
+| **Company Name**  | Asian Paints Limited    |
+| **Sector**        | Basic Materials         |
+| **Industry**      | Specialty Chemicals     |
+| **Market Cap**    | ₹2,395,526,135,808     |
+| **P/E Ratio**     | 88.28                   |
+| **P/B Ratio**     | 12.33                   |
+| **Dividend Yield**| 1.00%                   |
+| **EPS**           | ₹37.47                  |
+| **Beta**          | 0.391                   |
+| **52-Week High**  | ₹3394.90                |
+| **52-Week Low**   | ₹2124.75                |
+
+### Recent Income Statement Highlights
+| **Metric**                        | **Latest Period**     |
+|----------------------------------|-----------------------|
+| **Total Revenue**                | ₹338,151,700,000     |
+| **Gross Profit**                 | ₹142,228,100,000     |
+| **Operating Income**             | ₹49,877,100,000      |
+| **Net Income (Continuing Ops)**  | ₹36,672,300,000      |
+| **EBITDA**                       | ₹63,564,300,000      |
+| **Diluted EPS**                  | ₹38.25                |
+| **Total Expenses**               | ₹288,274,600,000     |
+| **Tax Provision**                | ₹13,933,600,000      |
+
+### Financial Performance Indicators
+- **Operating Expense**: ₹92,351,000,000
+- **Interest Expense**: ₹2,270,200,000
+- **Net Income from Continuing Operations**: ₹36,072,300,000
+- **Net Income Including Noncontrolling Interests**: ₹37,097,100,000
+
+### Summary
+Asian Paints Limited has a current stock price of ₹2493.00 with a market capitalization of approximately ₹2.4 trillion. The company resides in the Basic Materials sector, focusing on Specialty Chemicals. The P/E ratio stands at a high 88.28, reflecting the company's growth expectations. The recent financial performance shows continued profitability and a stable gross profit margin, with a significant total revenue of ₹338.15 billion in the latest period.
+
+Overall, Asian Paints appears to maintain a robust financial position despite the high valuation ratios, showcasing growth potential and efficient operations in its sector.

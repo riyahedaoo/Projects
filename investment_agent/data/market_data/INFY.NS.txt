@@ -1,0 +1,62 @@
+Here is the latest market data for **Infosys Limited (INFY.NS)**, along with a summary of analyst recommendations, stock fundamentals, and recent income statements:
+
+### Current Stock Price
+| **Symbol** | **Current Price (INR)** |
+|------------|--------------------------|
+| INFY.NS    | 1525.80                  |
+
+---
+
+### Analyst Recommendations
+| **Recommendation** | **Count** |
+|--------------------|-----------|
+| Strong Buy         | 10        |
+| Buy                | 21        |
+| Hold               | 12        |
+| Sell               | 1         |
+| Strong Sell        | 1         |
+
+#### Summary of Recommendations
+- There is a **positive outlook** with a majority of analysts recommending to **buy** or **strongly buy** the stock, indicating strong confidence in its future performance.
+
+---
+
+### Stock Fundamentals
+| **Metric**             | **Value**              |
+|------------------------|-----------------------|
+| Company Name           | Infosys Limited       |
+| Sector                 | Technology            |
+| Industry               | Information Technology Services |
+| Market Cap (INR)      | 6,324,853,145,600    |
+| P/E Ratio              | 21.10                 |
+| P/B Ratio              | 571.46                |
+| Dividend Yield         | 4.12%                 |
+| EPS                    | 67.3                  |
+| Beta                   | 0.348                 |
+| 52 Week High           | 2006.45               |
+| 52 Week Low            | 1307.00               |
+
+#### Overview
+Infosys Limited is a leading player in the Indian Technology sector, demonstrating solid fundamentals with attractive earnings (EPS) and a reasonable price-to-earnings (P/E) ratio that signals potential for value appreciation.
+
+---
+
+### Recent Income Statements
+| **Item**                               | **Latest Quarter (INR)** | **Previous Quarter (INR)** | **Two Quarters Ago (INR)** | **Three Quarters Ago (INR)** |
+|----------------------------------------|--------------------------|----------------------------|-----------------------------|-------------------------------|
+| Total Revenue                          | 19,277,000,000           | 18,562,000,000            | 18,212,000,000              | 16,311,000,000                |
+| Cost of Revenue                        | 13,405,000,000           | 12,975,000,000            | 12,709,000,000              | 10,996,000,000                |
+| Gross Profit                           | 5,872,000,000            | 5,587,000,000             | 5,503,000,000               | 5,315,000,000                 |
+| Total Expenses                         | 15,200,000,000           | 14,713,000,000            | 14,387,000,000              | 12,556,000,000                |
+| Operating Income                       | 4,077,000,000            | 3,849,000,000             | 3,825,000,000               | 3,755,000,000                 |
+| Net Income                             | 3,158,000,000            | 3,167,000,000             | 2,981,000,000               | 2,963,000,000                 |
+| Diluted EPS                            | 0.76                     | 0.76                       | 0.71                        | 0.70                         |
+
+### Summary of Key Income Metrics
+- **Total Revenue** has consistently increased, showing good growth momentum.
+- **Net Income** reflects solid profitability trends with a slight dip in the last quarter, yet remains stable overall.
+- **Operating Income** showcases the company's efficient cost management amidst growing revenues.
+
+---
+
+This summary presents a comprehensive view of **Infosys Limited**, showing promising opportunities for investors based on the current market insights and financial health indicators.

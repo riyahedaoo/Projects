@@ -1,0 +1,9 @@
+id,user_id,card_id,lounge_type,lounge_name,airport_code,visit_date,quarter
+1,1,14,domestic,Plaza Premium Lounge,DEL,2026-01-15,Q1
+2,1,14,domestic,Travel Club Lounge,BOM,2026-02-08,Q1
+3,1,14,international,Priority Pass Lounge,SIN,2026-02-20,Q1
+4,1,14,domestic,Plaza Premium Lounge,BLR,2026-03-05,Q1
+5,1,7,domestic,ICICI Sapphiro Lounge,DEL,2026-01-22,Q1
+6,1,7,domestic,ICICI Sapphiro Lounge,BOM,2026-02-14,Q1
+7,1,7,domestic,ICICI Sapphiro Lounge,HYD,2026-03-10,Q1
+8,3,13,domestic,HSBC Lounge,DEL,2026-02-12,Q1

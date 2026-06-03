@@ -1,0 +1,18 @@
+Here's the latest stock update and market data for SUNPHARMA.NS:
+
+### Current Stock Price
+| Symbol      | Current Price (INR) |
+|------------|---------------------|
+| SUNPHARMA.NS | 1601.20             |
+
+### Latest Company News
+| Title                                                                                                                      | Summary                                                                                                                                                                           | Publication Date         | Link                                                     |
+|----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------|----------------------------------------------------------|
+| India's Gland Pharma posts quarterly profit rise on Cenexi recovery, Europe sales growth                                  | Gland Pharma reported a nearly 50% jump in profit for Q1, driven by better margins and recovery at its European unit Cenexi, with a net profit of 2.15 billion rupees.          | 2025-08-05                | [Read more](https://finance.yahoo.com/news/indias-gland-pharma-posts-quarterly-115137418.html) |
+| India's Sun Pharma launches hair loss drug Leqselvi in US after patent settlement                                         | Sun Pharma launched its anti-baldness drug Leqselvi in the U.S. following a patent dispute settlement, with sales potential up to $900 million by FY30.                          | 2025-07-14                | [Read more](https://finance.yahoo.com/news/indias-sun-pharma-launches-anti-113850909.html)   |
+| India's Sun Pharma names Kirti Ganorkar as managing director                                                               | Sun Pharma appointed Kirti Ganorkar as managing director effective September 1, while Dilip Shanghvi will continue as executive director.                                       | 2025-06-13                | [Read more](https://finance.yahoo.com/news/indias-sun-pharma-names-kirti-124653753.html)     |
+
+### Summary
+- The current stock price for SUNPHARMA.NS is 1601.20 INR.
+- Notably, Sun Pharma has launched a new hair loss drug in the U.S. after resolving a patent issue, which could significantly boost its sales in the U.S. market.
+- Kirti Ganorkar was appointed as the new managing director on September 1, 2025, continuing the leadership transition within the company.

@@ -1,0 +1,16 @@
+Here's the latest stock update and market data for Hindustan Unilever (HINDUNILVR.NS):
+
+### Current Stock Price
+| Stock Symbol     | Current Price (INR) |
+|------------------|---------------------|
+| HINDUNILVR.NS    | 2692.70             |
+
+### Latest Company News
+| Date             | Title                                                                  | Summary                                                                                                                                                                                                 | Source               |
+|------------------|------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|
+| 2025-08-21       | Hindustan Unilever names ex-Hero MotoCorp boss Niranjan Gupta as CFO  | Former Hero MotoCorp CEO Niranjan Gupta has been appointed as the new CFO of Hindustan Unilever, starting November 1, succeeding Ritesh Tiwari.                                                        | [Reuters](https://www.reuters.com/) |
+| 2025-08-15       | India plans sweeping consumption tax cuts by October to boost economy  | India's government plans to reduce consumption taxes significantly by October to stimulate the economy amidst trade tensions with the US, shifting to a simplified two-rate tax structure.               | [Reuters](https://www.reuters.com/) |
+| 2025-08-01       | Hindustan Unilever hits nine-month high on gradual earnings recovery hopes | HUL is experiencing a surge, bouncing back from dull urban consumption trends, and is being supported by strong brokerage confidence in its growth strategy amidst competitive pressures.                   | [Reuters](https://www.reuters.com/) |
+
+### Summary
+Hindustan Unilever is currently trading at ₹2692.70. Recent news highlights its appointment of a new CFO, potential tax cuts in India that may benefit the company's market environment, and an optimistic outlook regarding its earnings recovery amidst competitive challenges.

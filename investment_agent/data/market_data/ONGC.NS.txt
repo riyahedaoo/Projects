@@ -1,0 +1,53 @@
+Here is the latest market data for ONGC.NS, along with a summary of analyst recommendations, stock fundamentals, and recent income statements presented in a detailed format:
+
+### Current Market Data
+| Field               | Value     |
+|---------------------|-----------|
+| **Stock Price**     | ₹234.30   |
+
+### Analyst Recommendations Summary
+#### Current Period
+| Recommendation | Count |
+|-----------------|-------|
+| Strong Buy      | 2     |
+| Buy             | 14    |
+| Hold            | 5     |
+| Sell            | 3     |
+| Strong Sell     | 1     |
+
+#### Previous Month
+| Recommendation | Count |
+|-----------------|-------|
+| Strong Buy      | 3     |
+| Buy             | 17    |
+| Hold            | 5     |
+| Sell            | 3     |
+| Strong Sell     | 2     |
+
+### Stock Fundamentals
+| Field                    | Value                |
+|--------------------------|----------------------|
+| **Company Name**         | Oil and Natural Gas Corporation Limited |
+| **Sector**               | Energy               |
+| **Industry**             | Oil & Gas Integrated  |
+| **Market Capitalization** | ₹2,947,564,175,360   |
+| **P/E Ratio**            | 6.56                 |
+| **P/B Ratio**            | 0.86                 |
+| **Dividend Yield**       | 6.3%                 |
+| **EPS**                  | ₹28.66               |
+| **Beta**                 | 0.383                |
+| **52-Week High**         | ₹334.40              |
+| **52-Week Low**          | ₹205.00              |
+
+### Recent Income Statements (in ₹)
+| Field                                | Q4 2023             | Q4 2022             | Q3 2023             | Q4 2021             |
+|--------------------------------------|---------------------|---------------------|---------------------|---------------------|
+| **Total Revenue**                    | ₹6,089,508,950,000  | ₹5,986,442,330,000  | ₹6,295,101,440,000  | ₹4,893,010,620,000  |
+| **Cost of Revenue**                  | ₹4,802,264,710,000  | ₹4,586,471,670,000  | ₹5,072,473,240,000  | ₹3,771,863,620,000  |
+| **Gross Profit**                     | ₹1,287,244,240,000  | ₹1,399,970,660,000  | ₹1,222,628,200,000  | ₹1,121,147,000,000  |
+| **Total Expenses**                   | ₹5,453,282,240,000  | ₹5,215,989,490,000  | ₹5,621,963,130,000  | ₹4,282,591,470,000  |
+| **Operating Income**                 | ₹636,226,710,000    | ₹770,452,840,000    | ₹673,138,310,000    | ₹610,419,150,000    |
+| **Net Income**                       | ₹362,256,230,000    | ₹491,439,260,000    | ₹367,093,340,000    | ₹455,221,060,000    |
+| **Diluted EPS**                      | ₹28.8                | ₹39.06              | ₹29.18              | ₹36.19              |
+
+This summary provides a comprehensive overview of ONGC.NS's market data, analyst opinions, fundamental metrics, and recent financial performance.

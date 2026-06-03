@@ -1,0 +1,27 @@
+Here is the latest stock update and news summary for Asian Paints (ASIANPAINT.NS):
+
+### Stock Market Data
+| Stock Symbol  | Current Price (INR) |
+|---------------|---------------------|
+| ASIANPAINT.NS | 2493.00             |
+
+### Latest News Summary
+1. **Demand Recovery Expectations**  
+   **Title:** [Asian Paints sees demand turnaround](https://sg.finance.yahoo.com/news/indias-asian-paints-meets-first-085224750.html)  
+   **Summary:** Asian Paints' CEO Amit Syngle indicated a potential recovery in demand driven by controlled domestic inflation and positive signs from urban areas. The company's first-quarter profit met expectations, marking an improvement in its decorative paints segment due to marginally better urban demand.  
+   **Publication Date:** July 29, 2025  
+   ![Asian Paints Logo](https://media.zenfs.com/en/reuters.com/e7fba3382a2ffd912a8a3041488cec7a)
+
+2. **Antitrust Inquiry Response**  
+   **Title:** [Asian Paints aims to quash Indian antitrust probe](https://sg.finance.yahoo.com/news/asian-paints-aims-quash-indian-083423395.html)  
+   **Summary:** Asian Paints is challenging an antitrust investigation, accusing officials of damaging its reputation through a mishandled investigation order. The Competition Commission of India is reviewing a complaint claiming that Asian Paints abused its market dominance through discounts.  
+   **Publication Date:** July 25, 2025  
+   ![Asian Paints Investigation](https://media.zenfs.com/en/reuters.com/d333af85c28b3d2907f2b390b45aef13)
+
+3. **Market Reaction on Reliance's Performance**  
+   **Title:** [Reliance slips to one-month low](https://sg.finance.yahoo.com/news/indias-reliance-falls-key-segments-050853551.html)  
+   **Summary:** Reliance Industries shares fell after posting a profit boost due to its stake sale in Asian Paints, although key segment earnings fell short of analyst expectations.  
+   **Publication Date:** July 21, 2025  
+   ![Reliance Logo](https://media.zenfs.com/en/reuters.com/a6d9343d77ad172b4d7fb2467e95ccd2)
+
+This summary gives you an overview of the current market position of Asian Paints along with key recent news that may impact its business performance and market sentiment.

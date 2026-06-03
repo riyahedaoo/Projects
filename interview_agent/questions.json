@@ -1,0 +1,127 @@
+[
+    {
+        "category": "Machine Learning",
+        "question": "Explain the difference between bias and variance."
+    },
+    {
+        "category": "Machine Learning",
+        "question": "What is overfitting and underfitting? How can you prevent them?"
+    },
+    {
+        "category": "Machine Learning",
+        "question": "How do decision trees work? What are their pros and cons?"
+    },
+    {
+        "category": "Machine Learning",
+        "question": "What’s the difference between bagging and boosting?"
+    },
+    {
+        "category": "Machine Learning",
+        "question": "Explain how a random forest works."
+    },
+    {
+        "category": "Machine Learning",
+        "question": "What is the ROC-AUC score? When is it useful?"
+    },
+    {
+        "category": "Machine Learning",
+        "question": "How do you handle imbalanced datasets?"
+    },
+    {
+        "category": "Machine Learning",
+        "question": "What is regularization (L1 vs L2)? How does it work?"
+    },
+    {
+        "category": "Machine Learning",
+        "question": "What’s the difference between classification and regression problems?"
+    },
+    {
+        "category": "Machine Learning",
+        "question": "What’s the intuition behind gradient descent?"
+    },
+
+
+    {
+        "category": "SQL",
+        "question": "Find the second highest salary from a table.."
+    },
+    {
+        "category": "SQL",
+        "question": "What is the difference between WHERE and HAVING?"
+    },
+    {
+        "category": "SQL",
+        "question": "Find employees who joined in the last 3 months."
+    },
+    {
+        "category": "SQL",
+        "question": "Explain all the joins in SQL."
+    },
+    {
+        "category": "SQL",
+        "question": "Get the top 2 salaries in each department."
+    },
+    {
+        "category": "SQL",
+        "question": "Given a table of candidates and their skills, you're tasked with finding the candidates best suited for an open Data Science job. You want to find candidates who are proficient in Python, Tableau, and PostgreSQL.Write a query to list the candidates who possess all of the required skills for the job. Sort the output by candidate ID in ascending order. table candidates have columns - user_id, skill"
+    },
+    {
+        "category": "SQL",
+        "question": "Assume you're given two tables containing data about Facebook Pages and their respective likes. Write a query to return the IDs of the Facebook pages that have zero likes. The output should be sorted in ascending order based on the page IDs. table pages have columns - page_id, page_name and table page_likes have columns - page_id, user_id"
+    },
+    {
+        "category": "SQL",
+        "question": "Assume you are given the table below on Uber transactions made by users. Write a query to obtain the third transaction of every user. Output the user id, spend and transaction date. table transactions have columns -  user id, spend and transaction date"
+    },
+    {
+        "category": "SQL",
+        "question": "A Microsoft Azure Supercloud customer is defined as a customer who has purchased at least one product from every product category listed in the products table. There are 3 different categories. Write a query that identifies the customer IDs of these Supercloud customers. table customer_contracts has columns - customer_id, product_id and amount"
+    },
+    {
+        "category": "SQL",
+        "question": "A shopping spree occurs when a user makes purchases on 3 or more consecutive days. List the user IDs who have gone on at least 1 shopping spree in ascending order. table transaction have columns - user_id, amount, transaction_date "
+    },
+
+
+    {
+        "category": "Statistics",
+        "question": "What is p-value? How do you interpret it?"
+    },
+    {
+        "category": "Statistics",
+        "question": "What is the Central Limit Theorem and why is it important?"
+    },
+    {
+        "category": "Statistics",
+        "question": "Explain Type I and Type II errors."
+    },
+    {
+        "category": "Statistics",
+        "question": "Explain correlation vs causation with examples."
+    },
+    {
+        "category": "Statistics",
+        "question": "What is hypothesis testing? What are the steps?"
+    },
+    {
+        "category": "Statistics",
+        "question": "What assumptions do linear regression models make?"
+    },
+    {
+        "category": "Statistics",
+        "question": "Explain precision, recall and F1 score. When is precision more important than recall?"
+    },
+    {
+        "category": "SQL",
+        "question": "Explain ACID property in SQL"
+    },
+    {
+        "category": "Machine Learning",
+        "question": "How do you handle multicollinearity?"
+    },
+    {
+        "category": "Machine Learning",
+        "question": "Explain k-means clustering."
+    }
+     
+]

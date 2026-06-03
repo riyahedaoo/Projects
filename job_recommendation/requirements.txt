@@ -1,0 +1,18 @@
+# Core
+streamlit>=1.28.0
+pandas>=2.0.0
+
+# Browser Automation
+browser-use>=0.1.0
+playwright>=1.40.0
+langchain-openai>=0.0.5
+
+# Security
+cryptography>=41.0.0
+
+# Existing dependencies
+langchain>=0.1.0
+faiss-cpu>=1.7.4
+openai>=1.0.0
+PyPDF2>=3.0.0
+python-multipart>=0.0.6

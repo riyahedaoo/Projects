@@ -1,0 +1,16 @@
+Here is the latest stock update and news for SBIN.NS (State Bank of India):
+
+### Current Stock Price
+| Stock Symbol | Price  |
+|--------------|--------|
+| SBIN.NS      | ₹808.40|
+
+### Latest News Summary
+| Title                                                                 | Summary                                                                                                                            | Publication Date         | Source                      |
+|-----------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|---------------------------|-----------------------------|
+| Chainlink Partners With SBI Group to Advance Tokenized Assets        | Despite the major partnership with Chainlink, the LINK token declined 5% amid broader crypto market weakness.                       | 2025-08-25                | CoinDesk                    |
+| SBI Partners With Chainlink to Develop Crypto Tools for APAC Banks    | SBI Group announced a partnership with Chainlink to develop cryptocurrency tools for banks across Japan and the Asia-Pacific region. | 2025-08-25                | Cryptonews                  |
+| India's Top Lender SBI Asks Regulator to Allow Banks to Fund Acquisitions | SBI requests the regulator to allow banks to fund acquisitions, as current restrictions force companies to seek alternative funding sources. | 2025-08-25                | Reuters                     |
+
+### Summary
+The State Bank of India is currently trading at ₹808.40. Recent news highlights its partnerships with Chainlink, focusing on the development of cryptocurrency tools and the advancement of tokenized assets. Additionally, SBI is pushing for regulatory changes to enable banks to finance acquisitions directly.

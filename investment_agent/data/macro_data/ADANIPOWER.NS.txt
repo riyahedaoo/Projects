@@ -1,0 +1,37 @@
+Here's the latest macro update for **Adani Power Limited (ADANIPOWER.NS)**, summarized:
+
+### Current Stock Price
+| Metric           | Value     |
+|------------------|-----------|
+| Current Price    | ₹593.95   |
+
+### Company Fundamentals
+| Metric            | Value                          |
+|-------------------|--------------------------------|
+| Company Name      | Adani Power Limited            |
+| Sector            | Utilities                      |
+| Industry          | Utilities - Independent Power Producers |
+| Market Cap        | ₹2.29 trillion                 |
+| P/E Ratio         | -266.35                        |
+| P/B Ratio         | 4.07                           |
+| Dividend Yield    | N/A                            |
+| EPS               | ₹31.20                         |
+| Beta              | 0.25                           |
+| 52-week High      | ₹684.45                        |
+| 52-week Low       | ₹432.00                        |
+
+### Recent Income Statement Highlights
+| Metric                                   | Latest Fiscal Year | Previous Year      |
+|------------------------------------------|--------------------|---------------------|
+| Total Revenue                            | ₹561.32 billion     | ₹500.51 billion      |
+| Gross Profit                             | ₹236.41 billion     | ₹197.58 billion      |
+| EBITDA                                   | ₹237.41 billion     | ₹278.02 billion      |
+| EBIT                                     | ₹194.32 billion     | ₹238.71 billion      |
+| Net Income                               | ₹129.39 billion     | ₹208.29 billion      |
+| Diluted EPS                              | ₹32.32              | ₹51.62               |
+| Total Expenses                           | ₹383.77 billion     | ₹353.03 billion      |
+| Net Interest Income                      | -₹18.02 billion     | ₹55.87 billion       |
+| Operating Income                         | ₹177.55 billion     | ₹147.47 billion      |
+
+### Conclusion
+Adani Power is currently trading at ₹593.95, with significant fluctuations in net income and earnings per share compared to the previous year. The company's market cap showcases considerable value in the utilities sector, although the negative P/E ratio suggests challenges in translating earnings into current stock value.

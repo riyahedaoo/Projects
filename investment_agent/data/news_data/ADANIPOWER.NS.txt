@@ -1,0 +1,22 @@
+The latest stock update and market data for **Adani Power (ADANIPOWER.NS)** is as follows:
+
+| **Stock Parameter**      | **Value**   |
+|--------------------------|-------------|
+| Current Stock Price      | ₹593.95     |
+
+### Latest Company News
+Here are the summaries of the three most recent news stories related to Adani Power:
+
+1. **Title:** [L&T gains Adani Power contract for 6.4GW thermal power units in India](https://finance.yahoo.com/news/l-t-gains-adani-power-144659793.html)
+   - **Summary:** Adani Power has placed an order to implement a project with L&T Energy – CarbonLite Solutions (LTECLS). Each thermal power unit will have a capacity of 800MW.
+   - **Published Date:** August 11, 2025
+
+2. **Title:** [Adani Power secures major power supply contract in Bihar, India](https://finance.yahoo.com/news/adani-power-secures-major-power-111427510.html)
+   - **Summary:** The company has been awarded a contract to source power from a new 2,400MW thermal power project in Pirpainti, Bihar.
+   - **Published Date:** August 7, 2025
+
+3. **Title:** [Adani to build India's biggest privately funded coal power plant in a decade](https://finance.yahoo.com/news/adani-build-indias-biggest-privately-081043427.html)
+   - **Summary:** The Adani Group will build a $3 billion coal-fired power plant in Bihar with a capacity of 2.4 gigawatts, marking a significant return of private sector investment in India's coal-based power projects.
+   - **Published Date:** August 7, 2025
+
+In summary, Adani Power is actively expanding its operations with major contracts related to both thermal power units and coal power plants, marking significant investments in the energy sector in India.

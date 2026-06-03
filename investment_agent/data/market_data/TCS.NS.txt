@@ -1,0 +1,51 @@
+Here is the latest market data and financial performance summary for Tata Consultancy Services (TCS.NS):
+
+### Current Market Data
+| Metric                    | Value              |
+|---------------------------|--------------------|
+| Current Stock Price       | ₹3157.00           |
+| Market Capitalization      | ₹11,422.31 Billion |
+| PE Ratio                  | 20.41              |
+| PB Ratio                  | 11.67              |
+| Dividend Yield             | 1.93%              |
+| EPS (Earnings Per Share)  | ₹136.08            |
+| Beta                      | 0.33               |
+| 52 Week High              | ₹4592.25           |
+| 52 Week Low               | ₹2991.60           |
+| Sector                    | Technology         |
+| Industry                  | Information Technology Services |
+
+### Analyst Recommendations
+| Recommendation   | Current (0m) | 1 Month Ago (-1m) | 2 Months Ago (-2m) | 3 Months Ago (-3m) |
+|-------------------|--------------|--------------------|---------------------|---------------------|
+| Strong Buy        | 11           | 10                 | 12                  | 12                  |
+| Buy               | 20           | 19                 | 19                  | 19                  |
+| Hold              | 8            | 12                 | 11                  | 11                  |
+| Sell              | 2            | 2                  | 2                   | 2                   |
+| Strong Sell       | 3            | 2                  | 1                   | 1                   |
+
+**Summary:** Analysts are generally positive, with a notable increase in "Strong Buy" ratings over the last three months. 
+
+### Stock Fundamentals Summary
+| Fundamental          | Value               |
+|----------------------|---------------------|
+| Company Name        | Tata Consultancy Services Limited |
+| Market Cap          | ₹11,422.31 Billion  |
+| PE Ratio            | 20.41               |
+| PB Ratio            | 11.67               |
+| Dividend Yield      | 1.93%               |
+| EPS                 | ₹136.08             |
+
+### Recent Income Statements (Last 4 Quarters)
+| Quarter Ended | Total Revenue (₹)  | Gross Profit (₹)    | Operating Income (₹) | Net Income (₹)      | Diluted EPS (₹) |
+|---------------|---------------------|----------------------|-----------------------|---------------------|-------------------|
+| Q2 2023 (Latest) | 2,553.24 Billion | 1,096.41 Billion     | 622.93 Billion        | 485.53 Billion      | 134.19            |
+| Q1 2023        | 2,408.93 Billion   | 1,080.22 Billion     | 594.25 Billion        | 459.08 Billion      | 125.88            |
+| Q4 2022        | 2,254.58 Billion   | 1,056.99 Billion     | 543.77 Billion        | 421.47 Billion      | 115.19            |
+| Q3 2022        | 1,917.54 Billion   | 914.87 Billion       | 485.88 Billion        | 383.27 Billion      | 103.62            |
+
+**Recent Trends:**
+- TCS has exhibited consistent revenue growth alongside stable gross profit margins.
+- The Net Income and EPS have shown a positive trend over the reported quarters.
+
+This detailed overview captures the essential financial metrics, analyst sentiment, and recent income performance of TCS.

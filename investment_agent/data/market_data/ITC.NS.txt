@@ -1,0 +1,48 @@
+Here is the latest market data and financial information for ITC Limited (ITC.NS):
+
+### Current Stock Price
+- **Price:** ₹403.35
+
+### Analyst Recommendations
+The analyst recommendations for ITC.NS have been summarized below:
+
+| Period        | Strong Buy | Buy | Hold | Sell | Strong Sell |
+|---------------|------------|-----|------|------|-------------|
+| Current (0m)  | 12         | 22  | 1    | 0    | 1           |
+| 1 Month Ago   | 12         | 23  | 1    | 0    | 1           |
+| 2 Months Ago  | 12         | 23  | 1    | 0    | 1           |
+| 3 Months Ago  | 13         | 22  | 1    | 0    | 1           |
+
+### Stock Fundamentals
+Here are the key fundamentals for ITC Limited:
+
+| Key Metric               | Value                |
+|--------------------------|---------------------|
+| **Company Name**         | ITC Limited          |
+| **Sector**               | Consumer Defensive    |
+| **Industry**             | Tobacco              |
+| **Market Cap**           | ₹5,052.64 billion    |
+| **P/E Ratio**            | 21.28                |
+| **P/B Ratio**            | 7.21                 |
+| **Dividend Yield**       | 3.89%                |
+| **EPS**                  | ₹15.93               |
+| **Beta**                 | 0.057                |
+| **52-Week High**         | ₹528.50              |
+| **52-Week Low**          | ₹390.15              |
+
+### Recent Income Statements
+Below is a summary of ITC's recent income statements:
+
+| FY Ending              | Total Revenue (₹) | Gross Profit (₹) | Operating Income (₹) | Net Income (₹)       |
+|------------------------|--------------------|-------------------|----------------------|-----------------------|
+| 31 Mar 2023            | 746.53 billion      | 422.77 billion     | 241.93 billion       | 347.47 billion        |
+| 31 Mar 2022            | 673.91 billion      | 400.45 billion     | 236.69 billion       | 204.59 billion        |
+| 31 Mar 2021            | 702.45 billion      | 407.84 billion     | 238.97 billion       | 191.92 billion        |
+| 31 Mar 2020            | 600.81 billion      | 333.35 billion     | 188.95 billion       | 152.43 billion        |
+
+### Summary
+- ITC.NS is currently trading at ₹403.35 with a mixed to positive analyst sentiment indicating a majority suggesting "Buy" or "Strong Buy".
+- The company exhibits a healthy fundamental profile with a market cap exceeding ₹5 trillion and robust revenue growth in the recent fiscal year.
+- Recent income statements reflect significant net income growth, suggesting strong operational performance despite economic fluctuations.
+
+This information should assist you in making informed decisions regarding ITC stocks.

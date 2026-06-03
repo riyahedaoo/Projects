@@ -1,0 +1,19 @@
+id,card_name,issuer,network,card_type,variant,joining_fee,annual_fee,reward_type,base_reward_rate,foreign_currency_markup,interest_rate_monthly,interest_rate_annual,min_income_required,is_lifetime_free
+1,SBI Cashback Card,SBI Card,Visa,cashback,standard,999,999,cashback,1.0,3.50,3.50,42.00,300000,false
+2,HDFC Regalia Gold,HDFC Bank,Visa,premium,gold,2500,2500,points,1.73,2.00,3.60,43.20,1800000,false
+3,Axis ACE,Axis Bank,Visa,cashback,standard,499,499,cashback,1.5,3.50,3.60,43.20,400000,false
+4,Amazon Pay ICICI,ICICI Bank,Visa,cashback,standard,0,0,cashback,1.0,1.99,3.75,45.00,300000,true
+5,Flipkart Axis Bank,Axis Bank,Visa,cashback,standard,500,500,cashback,1.0,3.50,3.60,43.20,300000,false
+6,Axis Magnus,Axis Bank,Visa,super_premium,premium,12500,12500,points,6.0,2.00,3.60,43.20,2400000,false
+7,ICICI Sapphiro,ICICI Bank,Visa,premium,premium,6500,3500,points,2.0,2.00,3.40,40.80,1200000,false
+8,IDFC First Wealth,IDFC First Bank,Visa,premium,premium,0,0,points,1.67,1.50,3.60,43.20,3600000,true
+9,Amex SmartEarn,American Express,Amex,rewards,standard,495,495,points,2.0,3.50,3.60,43.20,600000,false
+10,Amex Platinum Travel,American Express,Amex,travel,premium,5000,5000,points,2.5,3.50,3.60,43.20,600000,false
+11,Tata Neu Infinity HDFC,HDFC Bank,Visa,rewards,premium,1499,1499,neucoins,1.5,2.00,3.60,43.20,600000,false
+12,Standard Chartered Smart,Standard Chartered,Visa,cashback,standard,499,499,cashback,1.0,3.50,3.49,41.88,360000,false
+13,HSBC Cashback,HSBC,Visa,cashback,standard,999,999,cashback,1.5,3.50,3.49,41.88,600000,false
+14,HDFC Diners Club Black,HDFC Bank,Diners Club,super_premium,premium,10000,10000,points,3.3,2.00,3.60,43.20,1500000,false
+15,SBI SimplyCLICK,SBI Card,Visa,rewards,standard,499,499,points,1.25,3.50,3.50,42.00,300000,false
+16,ICICI Coral,ICICI Bank,Visa,rewards,standard,500,500,points,2.0,3.50,3.40,40.80,400000,false
+17,HDFC Millennia,HDFC Bank,Visa,cashback,standard,1000,1000,cashback,1.0,3.50,3.60,43.20,300000,false
+18,OneCard,OneCard (FPL Technologies),Visa,cashback,standard,0,0,cashback,1.0,2.00,3.60,43.20,0,true

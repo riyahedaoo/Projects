@@ -1,0 +1,57 @@
+Here is the latest market data for ICICI Bank Limited (ICICIBANK.NS), along with a summary of the analyst recommendations, stock fundamentals, and recent income statements.
+
+### Current Market Data
+| Metric                       | Value         |
+|------------------------------|---------------|
+| Current Stock Price          | ₹1415.00      |
+
+### Analyst Recommendations
+- **Current Recommendations** (Latest, 0m):
+  - Strong Buy: 7
+  - Buy: 29
+  - Hold: 3
+  - Sell: 0
+  - Strong Sell: 0
+
+- **Previous Recommendations**:
+  - 1 Month Ago:
+    - Strong Buy: 6
+    - Buy: 32
+    - Hold: 4
+  - 2 Months Ago:
+    - Strong Buy: 8
+    - Buy: 30
+    - Hold: 4
+  - 3 Months Ago:
+    - Strong Buy: 8
+    - Buy: 30
+    - Hold: 4
+
+### Stock Fundamentals
+| Metric                     | Value               |
+|----------------------------|---------------------|
+| Company Name               | ICICI Bank Limited   |
+| Sector                     | Financial Services   |
+| Industry                   | Banks - Regional     |
+| Market Capitalization      | ₹10,104.30 crore    |
+| PE Ratio                   | 37.30               |
+| PB Ratio                   | 3.06                |
+| Dividend Yield             | 0.78%               |
+| EPS (Earnings Per Share)   | ₹73.52              |
+| Beta                       | 0.495               |
+| 52 Week High               | ₹1500.00            |
+| 52 Week Low                | ₹1186.00            |
+
+### Recent Income Statements
+| Metric                                            | Q2 2023 (latest) | Q1 2023         | Q4 2022         | Q3 2022       | Q2 2022       |
+|---------------------------------------------------|------------------|------------------|------------------|----------------|----------------|
+| Total Revenue                                     | ₹2,055,592 crore | ₹1,612,102 crore | ₹1,341,894 crore | ₹1,163,639 crore | Not available  |
+| Net Income                                        | ₹510,292 crore   | ₹442,564 crore   | ₹340,366 crore   | ₹251,101 crore   | Not available  |
+| Diluted EPS                                       | ₹71.14           | ₹61.96           | ₹47.84           | ₹35.44           | Not available  |
+| Interest Income                                    | ₹1,863,314 crore | ₹1,595,159 crore | ₹1,210,668 crore | ₹954,068 crore   | Not available  |
+| Net Interest Income                                | ₹973,038 crore   | ₹854,078 crore   | ₹705,234 crore   | ₹542,402 crore   | Not available  |
+| Operating Revenue                                   | ₹2,055,592 crore | ₹1,612,102 crore | ₹1,341,894 crore | ₹1,163,639 crore | Not available  |
+
+### Summary
+- ICICIBANK.NS is currently trading at ₹1415.00, with a strong positive outlook from analysts with a majority recommending "Buy" or "Strong Buy."
+- The fundamentals indicate a healthy company in the financial services sector with a robust market capitalization and decent earnings growth reflected in the recent income statements. The bank has demonstrated a solid revenue generation capacity and continued profitability.

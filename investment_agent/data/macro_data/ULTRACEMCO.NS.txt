@@ -1,0 +1,35 @@
+Here is the latest macro update data for UltraTech Cement Limited (ULTRACEMCO.NS):
+
+### Current Stock Price
+- **Price**: ₹12,604.00
+
+### Company Overview
+- **Company Name**: UltraTech Cement Limited
+- **Sector**: Basic Materials
+- **Industry**: Building Materials
+- **Market Cap**: ₹3.71 trillion
+- **P/E Ratio**: 91.97
+- **P/B Ratio**: 5.24
+- **Dividend Yield**: 0.61%
+- **EPS**: ₹229.50
+- **Beta**: 0.43
+- **52-Week High**: ₹12,930.00
+- **52-Week Low**: ₹10,047.85
+
+### Key Financial Metrics (Latest Quarter)
+| Metric                                  | Value                  |
+|-----------------------------------------|------------------------|
+| **Total Revenue**                       | ₹759.55 billion        |
+| **Gross Profit**                        | ₹622.51 billion        |
+| **EBITDA**                              | ₹131.94 billion        |
+| **Net Income**                          | ₹60.39 billion         |
+| **Diluted EPS**                         | ₹205.13                |
+| **Operating Income**                    | ₹85.43 billion         |
+| **Total Expenses**                      | ₹674.13 billion        |
+| **Interest Expense**                    | ₹16.51 billion         |
+| **Effective Tax Rate**                  | 19.77%                 |
+
+### Summary
+UltraTech Cement Limited is a leading player in the building materials sector, with a solid market capitalization and robust stock performance metrics. The company shows a strong revenue growth trend and maintains a reasonable dividend yield. The earnings report indicates substantial net profit and EBITDA, suggesting operational efficiency and effective cost management.
+
+This data provides an overall positive outlook for the company's financial health and market position.

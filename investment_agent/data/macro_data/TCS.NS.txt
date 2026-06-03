@@ -1,0 +1,39 @@
+Here is the latest macro update data for Tata Consultancy Services Limited (TCS.NS):
+
+### Current Stock Price
+| Parameter        | Value        |
+|------------------|--------------|
+| Current Price    | ₹3157.00     |
+
+### Company Fundamentals
+| Parameter            | Value                     |
+|---------------------|---------------------------|
+| Company Name        | Tata Consultancy Services  |
+| Sector              | Technology                |
+| Industry            | Information Technology Services |
+| Market Cap          | ₹11,422,310,334,464      |
+| P/E Ratio           | 20.41                     |
+| P/B Ratio           | 11.67                     |
+| Dividend Yield      | 1.93%                     |
+| EPS                 | ₹136.08                   |
+| Beta                | 0.33                      |
+| 52-Week High        | ₹4592.25                  |
+| 52-Week Low         | ₹2991.60                  |
+
+### Income Statement Highlights
+| Parameter                                       | Latest Quarter (as of 1743379200000) | Previous Quarter (as of 1711843200000) |
+|-------------------------------------------------|-------------------------------------|----------------------------------------|
+| Total Revenue                                   | ₹2,553,240,000,000                  | ₹2,408,930,000,000                     |
+| Gross Profit                                    | ₹1,096,410,000,000                  | ₹1,080,220,000,000                     |
+| Operating Income                                 | ₹622,930,000,000                    | ₹594,250,000,000                       |
+| Net Income                                      | ₹485,530,000,000                    | ₹459,080,000,000                       |
+| Total Expenses                                  | ₹1,930,310,000,000                  | ₹1,814,680,000,000                     |
+| Diluted EPS                                     | ₹134.19                              | ₹125.88                                 |
+| EBITDA                                          | ₹713,690,000,000                    | ₹677,600,000,000                       |
+
+**Summary Interpretation**:
+- Tata Consultancy Services is currently trading at ₹3157. The company's fundamentals indicate strong performance with a market cap exceeding ₹11 trillion and a stable P/E ratio of 20.41. The stock has shown moderate volatility with a beta of 0.33.
+- The company has continued growth with a significant increase in its total revenue, gross profit, and net income compared to the previous quarter. The diluted earnings per share also reflect an upward trend.
+- The figures indicate a robust financial position, underscoring TCS's effectiveness in navigating the market dynamics within the information technology sector.
+
+This encapsulates the latest financial standing and performance metrics for Tata Consultancy Services Limited.

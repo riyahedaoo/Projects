@@ -1,0 +1,16 @@
+The latest stock update and company news for WIPRO.NS are summarized in the table below:
+
+| **Metric**                | **Value**                |
+|---------------------------|--------------------------|
+| Current Stock Price       | ₹251.75                  |
+
+### Recent News Stories
+
+| **Date**       | **Title**                                                                                                   | **Summary**                                                                                      | **Source**                                     |
+|----------------|-------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|------------------------------------------------|
+| 2025-08-27     | [Asian Equities Traded in the US as American Depositary Receipts Sharply Lower in Wednesday Trading](https://finance.yahoo.com/news/asian-equities-traded-us-american-143945522.html) | Asian equities traded in the US as American Depositary Receipts were sharply lower Wednesday morning. | MT Newswires                                   |
+| 2025-08-25     | [Citi Reiterates a Sell Rating on Wipro Limited (WIT), Sets a PT of INR225](https://finance.yahoo.com/news/citi-reiterates-sell-rating-wipro-144614800.html) | Citi analyst Surendra Goyal maintained a Sell rating on Wipro, setting a price target of INR225. | Insider Monkey                                 |
+| 2025-08-22     | [Wipro to acquire Harman’s DTS business arm](https://www.verdict.co.uk/wipro-harmans-dts-business-arm/)  | Wipro will acquire Harman's DTS business, integrating physical and digital technologies.        | Verdict                                        |
+
+### Summary
+Wipro's current stock price stands at ₹251.75. The latest news indicates a sell rating from Citi with a price target of INR225, and recent developments include Wipro's plans to acquire Harman's DTS business arm, which aims to blend physical and digital solutions. Additionally, there is a general decline in Asian equities trading in the US.

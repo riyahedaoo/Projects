@@ -1,0 +1,91 @@
+id,card_id,category,merchant,reward_type,reward_rate,is_excluded,cap_amount,cap_period,combined_cap_group,condition,min_txn_amount,display_note
+1,1,shopping_online,,cashback,5.0,false,5000,statement_cycle,,,,5% on all online spends
+2,1,shopping_offline,,cashback,1.0,false,5000,statement_cycle,,,,1% on all offline spends
+3,1,fuel,,cashback,0.0,true,,,,,0,Excluded from cashback
+4,1,utilities,,cashback,0.0,true,,,,,0,Excluded from cashback
+5,1,general,,cashback,1.0,false,5000,statement_cycle,,,,1% fallback on non-excluded spends
+6,2,general,,points,1.73,false,,,,,,4 RPs per Rs 150; 1 RP = Rs 0.65 Gold Catalogue
+7,2,shopping_online,Myntra,points,8.67,false,,,,,,20 RPs per Rs 150 on Myntra
+8,2,shopping_online,Nykaa,points,8.67,false,,,,,,20 RPs per Rs 150 on Nykaa
+9,2,shopping_offline,Reliance Digital,points,8.67,false,,,,,,20 RPs per Rs 150 on Reliance Digital
+10,2,shopping_offline,Marks & Spencer,points,8.67,false,,,,,,20 RPs per Rs 150 on Marks and Spencer
+11,3,utilities,,cashback,5.0,false,500,monthly,axis_ace_accelerated,google_pay,,5% via Google Pay bill payments
+12,3,food_dining,Swiggy,cashback,4.0,false,500,monthly,axis_ace_accelerated,,,4% on Swiggy
+13,3,food_dining,Zomato,cashback,4.0,false,500,monthly,axis_ace_accelerated,,,4% on Zomato
+14,3,travel,Ola,cashback,4.0,false,500,monthly,axis_ace_accelerated,,,4% on Ola
+15,3,general,,cashback,1.5,false,,,,,,1.5% on all other spends
+16,3,fuel,,cashback,0.0,true,,,,,0,Excluded from cashback
+17,4,shopping_online,Amazon,cashback,5.0,false,,,,,0,5% on Amazon for Prime members
+18,4,shopping_online,Amazon,cashback,3.0,false,,,,non_prime,,3% on Amazon for non-Prime members
+19,4,shopping_online,,cashback,2.0,false,,,,amazon_pay_partner,,2% at Amazon Pay partner merchants
+20,4,general,,cashback,1.0,false,,,,,,1% on all other spends
+21,4,fuel,,cashback,0.0,true,,,,,0,Excluded from rewards
+22,5,shopping_online,Flipkart,cashback,5.0,false,4000,quarterly,,,,5% on Flipkart
+23,5,shopping_online,Myntra,cashback,7.5,false,4000,quarterly,,,,7.5% on Myntra
+24,5,travel,Cleartrip,cashback,5.0,false,4000,quarterly,,,,5% on Cleartrip
+25,5,food_dining,Swiggy,cashback,4.0,false,,,,,,4% on Swiggy unlimited
+26,5,travel,Uber,cashback,4.0,false,,,,,,4% on Uber unlimited
+27,5,entertainment,PVR,cashback,4.0,false,,,,,,4% on PVR unlimited
+28,5,general,,cashback,1.0,false,,,,,,1% on all other transactions
+29,6,general,,points,6.0,false,,,spend_tier_base,monthly_spend_lte_150000,,12 EDGE RPs per Rs 200 up to Rs 1.5L/month
+30,6,general,,points,17.5,false,,,spend_tier_high,monthly_spend_gt_150000,,35 EDGE RPs per Rs 200 above Rs 1.5L/month
+31,6,travel,,points,30.0,false,,,travel_edge_base,travel_edge_portal|monthly_spend_lte_200000,,60 EDGE RPs per Rs 200 on Travel EDGE up to Rs 2L/month
+32,6,travel,,points,17.5,false,,,travel_edge_high,travel_edge_portal|monthly_spend_gt_200000,,35 EDGE RPs per Rs 200 on Travel EDGE above Rs 2L/month
+33,6,fuel,,points,0.0,true,,,,,0,Excluded from rewards
+34,6,utilities,,points,0.0,true,,,,,0,Excluded from rewards
+35,7,shopping_online,,points,2.0,false,,,,domestic,,2 RPs per Rs 100 on domestic spends
+36,7,shopping_offline,,points,2.0,false,,,,domestic,,2 RPs per Rs 100 on domestic spends
+37,7,travel,,points,4.0,false,,,,international,,4 RPs per Rs 100 on overseas spends
+38,7,utilities,,points,1.0,false,,,,,,1 RP per Rs 100 on utilities and insurance
+39,7,general,,points,2.0,false,,,,domestic,,2 RPs per Rs 100 fallback
+40,8,shopping_online,,points,1.67,false,,,idfc_10x,monthly_spend_gt_20000,,10x rewards above Rs 20000/month
+41,8,shopping_offline,,points,1.67,false,,,idfc_10x,monthly_spend_gt_20000,,10x rewards above Rs 20000/month
+42,8,general,,points,0.50,false,,,idfc_3x,monthly_spend_lte_20000,,3x rewards up to Rs 20000/month
+43,8,utilities,,points,0.17,false,,,,,,1x rewards on utility bills
+44,8,travel,,points,5.56,false,8000,yearly,,idfc_travel_shop,,50 bonus RPs per Rs 150 on hotel bookings via Travel and Shop
+45,9,shopping_online,Flipkart,points,20.0,false,500,monthly,amex_se_10x,,,10X MR points on Flipkart
+46,9,food_dining,Zomato,points,20.0,false,500,monthly,amex_se_10x_food,,,10X MR points on Zomato
+47,9,shopping_online,Amazon,points,10.0,false,250,monthly,,,,5X MR points on Amazon
+48,9,shopping_online,Myntra,points,20.0,false,500,monthly,amex_se_10x,,,10X MR points on Myntra
+49,9,entertainment,BookMyShow,points,20.0,false,500,monthly,amex_se_10x,,,10X MR points on BookMyShow
+50,9,travel,Uber,points,20.0,false,500,monthly,amex_se_10x,,,10X MR points on Uber
+51,9,general,,points,2.0,false,,,,,,1 MR point per Rs 50 on other spends
+52,9,fuel,,points,0.0,true,,,,,0,Excluded from rewards
+53,9,utilities,,points,0.0,true,,,,,0,Excluded from rewards
+54,10,travel,,points,2.5,false,,,,,,1 MR point per Rs 50
+55,10,food_dining,,points,2.5,false,,,,,,1 MR point per Rs 50 on dining
+56,10,shopping_online,,points,2.5,false,,,,,,1 MR point per Rs 50 on shopping
+57,10,general,,points,2.5,false,,,,,,1 MR point per Rs 50 fallback
+58,10,fuel,,points,0.0,true,,,,,0,Excluded from rewards
+59,10,utilities,,points,0.0,true,,,,,0,Excluded from rewards
+60,11,shopping_online,Tata Neu,neucoins,10.0,false,,,,tata_neu_app_neupass,,5% + additional 5% via Tata Neu App
+61,11,travel,Air India,neucoins,5.0,false,,,,tata_neu,,5% on Air India via Tata Neu
+62,11,shopping_offline,Westside,neucoins,5.0,false,,,,tata_neu,,5% on Westside via Tata Neu
+63,11,shopping_online,BigBasket,neucoins,5.0,false,,,,tata_neu,,5% on BigBasket via Tata Neu
+64,11,general,,neucoins,1.5,false,,,,,,1.5% on non-Tata spends
+65,11,fuel,,neucoins,0.0,true,,,,,0,Excluded from rewards
+66,12,shopping_online,,cashback,2.0,false,1000,monthly,,,,2% on online spends
+67,12,shopping_offline,,cashback,1.0,false,500,monthly,,,,1% on offline spends
+68,12,general,,cashback,1.0,false,500,monthly,,,,1% fallback
+69,12,fuel,,cashback,0.0,true,,,,,0,Excluded from cashback
+70,13,food_dining,,cashback,10.0,false,1000,monthly,,,,10% on dining grocery food delivery
+71,13,shopping_online,,cashback,1.5,false,,,,,,1.5% on all other spends
+72,13,shopping_offline,,cashback,1.5,false,,,,,,1.5% on all offline spends
+73,13,general,,cashback,1.5,false,,,,,,1.5% fallback
+74,13,fuel,,cashback,0.0,true,,,,,0,Excluded from cashback
+75,14,food_dining,,points,3.3,false,,,,,,5 RPs per Rs 150
+76,14,shopping_online,,points,3.3,false,,,,,,5 RPs per Rs 150
+77,14,travel,,points,3.3,false,,,,,,5 RPs per Rs 150
+78,14,general,,points,3.3,false,,,,,,5 RPs per Rs 150 fallback
+79,15,shopping_online,,points,2.5,false,,,,,,10X RPs on online partner spends
+80,15,shopping_online,Amazon,points,2.5,false,,,,,,10X RPs on Amazon
+81,15,general,,points,1.25,false,,,,,,1 RP per Rs 100
+82,16,food_dining,,points,2.0,false,,,,,,2 PAYBACK pts per Rs 100
+83,16,shopping_online,,points,2.0,false,,,,,,2 PAYBACK pts per Rs 100
+84,16,entertainment,BookMyShow,points,2.0,false,,,,,,Buy 1 Get 1 on BookMyShow
+85,16,general,,points,2.0,false,,,,,,2 PAYBACK pts per Rs 100
+86,17,shopping_online,,cashback,5.0,false,1000,monthly,,,,5% on Amazon Flipkart Myntra etc
+87,17,food_dining,Swiggy,cashback,5.0,false,1000,monthly,,,,5% on Swiggy
+88,17,general,,cashback,1.0,false,,,,,,1% on all other spends
+89,18,shopping_online,,cashback,5.0,false,,,,,,Up to 5X on select merchants
+90,18,general,,cashback,1.0,false,,,,,,1% on all other spends

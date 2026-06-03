@@ -1,0 +1,46 @@
+Here's the latest market data for Bajaj Finance Limited (BAJFINANCE.NS):
+
+### Current Stock Price
+| Stock Symbol   | Current Price (INR) |
+|----------------|----------------------|
+| BAJFINANCE.NS  | 876.00               |
+
+### Analyst Recommendations Summary
+| Period    | Strong Buy | Buy | Hold | Sell | Strong Sell |
+|-----------|------------|-----|------|------|-------------|
+| 0         | 7          | 11  | 10   | 3    | 2           |
+| -1        | 7          | 11  | 11   | 3    | 2           |
+| -2        | 8          | 12  | 9    | 3    | 2           |
+| -3        | 8          | 12  | 9    | 3    | 2           |
+
+**Summary of Recommendations:**
+- The analyst sentiment remains positive, with a consistent number of "Strong Buy" and "Buy" recommendations. The "Hold" ratings have varied slightly over the months, while "Sell" and "Strong Sell" recommendations have remained low.
+
+### Stock Fundamentals
+| Fundamental         | Value                      |
+|---------------------|----------------------------|
+| Company Name        | Bajaj Finance Limited      |
+| Sector              | Financial Services         |
+| Industry            | Credit Services            |
+| Market Cap          | ₹5,443.60 billion         |
+| P/E Ratio           | 21.64                      |
+| P/B Ratio           | 5.62                       |
+| Dividend Yield      | 0.5%                       |
+| EPS                 | ₹28.04                     |
+| Beta                | 0.476                      |
+| 52-Week High        | ₹978.80                    |
+| 52-Week Low         | ₹645.10                    |
+
+### Income Statements (Recent 4 Quarters)
+| Quarter Ending            | Total Revenue (INR) | Net Income (INR) | Basic EPS (₹) | Diluted EPS (₹) |
+|---------------------------|----------------------|-------------------|----------------|------------------|
+| July 2023 (Q1)           | ₹423,563,300,000     | ₹166,378,200,000  | ₹26.89         | ₹26.82           |
+| April 2023 (Q4)          | ₹343,263,200,000     | ₹144,511,700,000  | ₹23.69         | ₹23.60           |
+| January 2023 (Q3)        | ₹269,669,000,000     | ₹115,076,900,000  | ₹19.05         | ₹18.96           |
+| October 2022 (Q2)        | ₹201,322,100,000     | ₹70,282,300,000   | ₹11.66         | ₹11.58           |
+
+**Income Statement Summary:**
+- In the most recent quarter (July 2023), Bajaj Finance reported a total revenue of approx. ₹423.56 billion and a net income of approx. ₹166.38 billion, showing substantial growth compared to previous quarters.
+- The EPS has increased over the quarters, indicating improving profitability.
+
+This detailed summary of Bajaj Finance Limited provides a comprehensive view of its current market performance and financial health.

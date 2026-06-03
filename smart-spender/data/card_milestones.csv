@@ -1,0 +1,34 @@
+id,card_id,milestone_type,spend_threshold,period,reward_type,reward_value,reward_currency,is_progressive,progress_trackable,display_note
+1,1,fee_waiver,200000,yearly,fee_waiver,999,INR,false,true,Annual fee waived on Rs 2L yearly spend
+2,2,voucher,150000,quarterly,voucher,1500,INR,false,true,Rs 1500 voucher from Myntra/Marriott/M&S/Reliance Digital
+3,2,voucher,500000,yearly,voucher,5000,INR,false,true,Rs 5000 flight voucher on Rs 5L annual spend
+4,2,voucher,750000,yearly,voucher,5000,INR,false,true,Additional Rs 5000 flight voucher on Rs 7.5L annual spend
+5,3,fee_waiver,200000,yearly,fee_waiver,499,INR,false,true,Annual fee waived on Rs 2L yearly spend
+6,5,fee_waiver,350000,yearly,fee_waiver,500,INR,false,true,Annual fee waived on Rs 3.5L yearly spend
+7,6,fee_waiver,2500000,yearly,fee_waiver,12500,INR,false,true,Annual fee waived on Rs 25L yearly spend
+8,7,bonus_points,400000,yearly,points,4000,points,true,true,4000 RPs on Rs 4L yearly spend; then 2000 per additional 1L
+9,7,bonus_points,500000,yearly,points,2000,points,true,true,2000 RPs at Rs 5L
+10,7,bonus_points,600000,yearly,points,2000,points,true,true,2000 RPs at Rs 6L
+11,7,bonus_points,700000,yearly,points,2000,points,true,true,2000 RPs at Rs 7L
+12,7,bonus_points,800000,yearly,points,2000,points,true,true,2000 RPs at Rs 8L
+13,7,bonus_points,900000,yearly,points,2000,points,true,true,2000 RPs at Rs 9L
+14,7,bonus_points,1000000,yearly,points,2000,points,true,true,2000 RPs at Rs 10L
+15,7,bonus_points,1100000,yearly,points,2000,points,true,true,2000 RPs at Rs 11L
+16,7,bonus_points,1200000,yearly,points,2000,points,true,true,2000 RPs at Rs 12L (max 20000 pts/year)
+17,7,fee_waiver,600000,yearly,fee_waiver,3500,INR,false,true,Annual fee waived on Rs 6L yearly spend
+18,9,cashback,10000,one_time,cashback,500,INR,false,false,Welcome: Rs 500 on Rs 10000 in first 90 days
+19,9,voucher,120000,yearly,voucher,500,INR,true,true,Rs 500 voucher at Rs 1.2L
+20,9,voucher,180000,yearly,voucher,500,INR,true,true,Rs 500 voucher at Rs 1.8L
+21,9,voucher,240000,yearly,voucher,500,INR,true,true,Rs 500 voucher at Rs 2.4L
+22,9,fee_waiver,40000,yearly,fee_waiver,495,INR,false,true,Renewal fee waived on Rs 40000 annual spend
+23,10,bonus_points,15000,one_time,points,10000,points,false,false,Welcome: 10000 MR points on Rs 15000 in first 90 days
+24,10,bonus_points,190000,yearly,points,7500,points,true,true,7500 bonus MR points at Rs 1.9L
+25,10,bonus_points,400000,yearly,points,10000,points,true,true,10000 bonus MR points at Rs 4L
+26,10,bonus_points,700000,yearly,voucher,10000,INR,true,true,22500 MR points + Rs 10000 Taj voucher at Rs 7L
+27,11,fee_waiver,300000,yearly,fee_waiver,1499,INR,false,true,Annual fee waived on Rs 3L yearly spend
+28,12,fee_waiver,120000,yearly,fee_waiver,499,INR,false,true,Annual fee reversed on Rs 1.2L yearly spend
+29,13,fee_waiver,200000,yearly,fee_waiver,999,INR,false,true,Annual fee reversed on Rs 2L yearly spend
+30,14,fee_waiver,500000,yearly,fee_waiver,10000,INR,false,true,Annual fee waived on Rs 5L yearly spend
+31,15,fee_waiver,100000,yearly,fee_waiver,499,INR,false,true,Annual fee waived on Rs 1L yearly spend
+32,16,fee_waiver,125000,yearly,fee_waiver,500,INR,false,true,Annual fee waived on Rs 1.25L yearly spend
+33,17,fee_waiver,100000,yearly,fee_waiver,1000,INR,false,true,Annual fee waived on Rs 1L yearly spend

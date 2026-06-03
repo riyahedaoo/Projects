@@ -1,0 +1,34 @@
+Here’s the latest macro update for **Oil and Natural Gas Corporation Limited (ONGC)** based on the latest data:
+
+### Current Stock Price
+- **Price:** ₹234.30
+
+### Fundamental Data
+| Metric                     | Value                 |
+|----------------------------|-----------------------|
+| **Company Name**           | Oil and Natural Gas Corporation Limited |
+| **Sector**                 | Energy                |
+| **Industry**               | Oil & Gas Integrated   |
+| **Market Cap**             | ₹2.95 trillion        |
+| **P/E Ratio**              | 6.56                  |
+| **P/B Ratio**              | 0.86                  |
+| **Dividend Yield**         | 6.3%                  |
+| **EPS**                    | ₹28.66                |
+| **Beta**                   | 0.383                 |
+| **52-Week High**           | ₹334.40               |
+| **52-Week Low**            | ₹205.00               |
+
+### Income Statement Overview
+| Data Point                             | Q1 2023 (Latest)   | Q1 2022           | Q2 2023           | Q4 2022           |
+|----------------------------------------|---------------------|-------------------|-------------------|-------------------|
+| **Total Revenue**                      | ₹6.09 trillion      | ₹5.99 trillion    | ₹6.30 trillion    | ₹4.89 trillion     |
+| **Gross Profit**                       | ₹1.29 trillion      | ₹1.40 trillion    | ₹1.22 trillion    | ₹1.12 trillion     |
+| **EBITDA**                             | ₹989.31 billion     | ₹1.17 trillion    | ₹776.69 billion   | ₹847.87 billion    |
+| **Net Income From Continuing Operations** | ₹362.26 billion     | ₹491.44 billion   | ₹367.09 billion   | ₹455.22 billion    |
+| **Total Expenses**                     | ₹5.45 trillion      | ₹5.22 trillion    | ₹5.62 trillion    | ₹4.28 trillion     |
+| **Basic EPS**                          | ₹28.80              | ₹39.06            | ₹29.18            | ₹36.19             |
+
+### Summary
+ONGC is currently trading at ₹234.30 with strong fundamentals, characterized by a healthy P/E ratio of 6.56 and a solid dividend yield of 6.3%. Its recent financial performance shows good revenue generation with a total revenue of ₹6.09 trillion in Q1 2023, despite a decrease in net income compared to the previous year. The company's stock has a beta of 0.383, indicating lower volatility compared to the market.
+
+Please let me know if you need any further details!

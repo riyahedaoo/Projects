@@ -1,0 +1,19 @@
+id,card_id,lounge_type,lounge_network,complimentary_visits_per_year,visits_per_quarter,is_unlimited,spend_threshold_for_access,spend_threshold_period,guest_visits_per_year,requires_priority_pass,display_note
+1,2,domestic,HDFC Lounge Program,12,3,false,0,,0,false,12 domestic visits per year
+2,2,international,Priority Pass,6,0,false,0,,0,true,6 international visits for primary + add-on
+3,3,domestic,Axis Bank Lounge Program,4,0,false,50000,quarterly,0,false,4 domestic visits on Rs 50000 quarterly spend
+4,6,domestic,Axis Bank Lounge Program,-1,0,true,50000,quarterly,0,false,Unlimited domestic on Rs 50000 quarterly spend
+5,6,international,Priority Pass,-1,0,true,0,,4,true,Unlimited international via Priority Pass
+6,7,domestic,ICICI Lounge Program,16,4,false,75000,quarterly,0,false,4 domestic visits per quarter on Rs 75000 quarterly spend
+7,7,international,Priority Pass,2,0,false,0,,0,true,2 international visits per year
+8,8,domestic,IDFC FIRST Lounge Program,8,2,false,0,,0,false,2 domestic airport and spa visits per quarter
+9,8,international,Priority Pass,8,2,false,0,,0,true,2 international visits per quarter
+10,8,railway,IDFC Railway Lounge,4,0,false,0,,0,false,4 railway lounge visits per year
+11,10,domestic,Amex Lounge Program,8,2,false,0,,0,false,8 domestic visits per year max 2 per quarter
+12,10,international,Priority Pass,0,0,false,0,,0,true,Priority Pass membership free but visits at own cost
+13,11,domestic,HDFC Lounge Program,8,2,false,50000,quarterly,0,false,8 domestic visits max 2 per quarter on Rs 50000 quarterly spend
+14,11,international,Priority Pass,4,1,false,0,,0,true,4 international visits max 1 per quarter
+15,13,domestic,HSBC Lounge Program,4,1,false,0,,0,false,4 domestic visits 1 per quarter
+16,14,domestic,HDFC Lounge Program,-1,0,true,0,,0,false,Unlimited domestic via Diners Club and Priority Pass
+17,14,international,Priority Pass,-1,0,true,0,,0,true,Unlimited international via Priority Pass
+18,16,domestic,ICICI Lounge Program,4,1,false,0,,0,false,4 domestic visits per year

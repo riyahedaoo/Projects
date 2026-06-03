@@ -1,0 +1,22 @@
+The latest stock update and news for L&T (LT.NS) are summarized below:
+
+### Current Stock Price
+| Symbol | Current Price (INR) |
+|--------|---------------------|
+| LT.NS  | 3552.00             |
+
+### Latest News Headlines
+| Date       | Title                                                                               | Summary                                                                                                                | Source                  |
+|------------|-------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|-------------------------|
+| 2025-08-11 | [L&T gains Adani Power contract for 6.4GW thermal power units in India](https://finance.yahoo.com/news/l-t-gains-adani-power-144659793.html) | Adani Power has placed an order fulfilled by L&T Energy – CarbonLite Solutions (LTECLS).                               | Power Technology        |
+| 2025-08-04 | [L&T acquires contract for BESS-integrated solar plant in Bihar, India](https://finance.yahoo.com/news/l-t-acquires-contract-bess-094736317.html) | The four-hour BESS-integrated solar facility will be financed via an 80:20 model.                                      | World Construction Network |
+| 2025-07-30 | [India's Larsen & Toubro jumps as investors cheer earnings beat](https://finance.yahoo.com/news/indias-l-t-jumps-first-035802470.html) | The stock rose by up to 4.5% to 3,652.70 rupees, boosted by earnings beat and a positive long-term outlook.             | Reuters                 |
+
+### Summary
+- The current stock price of L&T (LT.NS) is **INR 3552.00**.
+- Recent news highlights include:
+  - A contract secured for **6.4GW thermal power units** with Adani Power.
+  - An acquisition of a **BESS-integrated solar plant** in Bihar marked by an 80:20 financing model.
+  - An increase in stock value following positive earnings reports, with analysts indicating a bright future for the company owing to government infrastructure investments.
+
+These updates suggest a strong position for L&T in the market, bolstered by new contracts and favorable earnings performance.

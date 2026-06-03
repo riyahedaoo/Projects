@@ -1,0 +1,37 @@
+Here’s the latest macro update for Avenue Supermarts Limited (DMART.NS):
+
+### Current Stock Price
+| Metric          | Value            |
+|------------------|------------------|
+| Current Price    | ₹4725.00         |
+
+### Company Fundamentals
+| Metric               | Value                |
+|----------------------|----------------------|
+| Company Name         | Avenue Supermarts Limited |
+| Sector               | Consumer Defensive    |
+| Industry             | Discount Stores       |
+| Market Cap           | ₹3,074,713,452,544   |
+| P/E Ratio            | 90.40                |
+| P/B Ratio            | 14.34                |
+| Dividend Yield       | N/A                  |
+| EPS                  | ₹41.50               |
+| Beta                 | 0.43                 |
+| 52-Week High         | ₹5484.85             |
+| 52-Week Low          | ₹3340.00             |
+
+### Recent Income Statement Highlights
+| Metric                          | Most Recent (in ₹)   |
+|---------------------------------|----------------------|
+| Total Revenue                   | ₹593,580,500,000     |
+| Gross Profit                    | ₹88,063,500,000      |
+| Total Expenses                  | ₹557,402,400,000     |
+| Operating Income                | ₹36,178,100,000      |
+| Net Income                      | ₹27,074,500,000      |
+| Diluted EPS                     | ₹41.50               |
+| Normalized EBITDA               | ₹46,116,400,000      |
+
+### Summary
+Avenue Supermarts Limited, operating in the consumer defensive sector, is currently priced at ₹4725. The company's market capitalization stands robust at approximately ₹3.07 trillion. Despite a high P/E ratio of 90.40, the company displays healthy earnings per share (EPS) of ₹41.50, suggesting investor confidence. The recent income statement reflects a significant total revenue and net income, indicating a strong operational performance. The company has seen a solid gross profit margin, underpinning its profitability in the competitive discount retail space. 
+
+This information provides a snapshot of DMART's financial health and market performance as of now.

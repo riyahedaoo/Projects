@@ -1,0 +1,38 @@
+Here is the latest macro update for Bajaj Finance Limited (BAJFINANCE.NS):
+
+### Current Stock Price
+| Metric           | Value       |
+|------------------|-------------|
+| Stock Price      | ₹876.00     |
+
+### Company Fundamentals
+| Metric                      | Value                |
+|-----------------------------|----------------------|
+| Company Name                | Bajaj Finance Limited |
+| Sector                      | Financial Services    |
+| Industry                    | Credit Services       |
+| Market Capitalization       | ₹5,443,604,185,088   |
+| PE Ratio                    | 21.64                |
+| PB Ratio                    | 5.62                 |
+| Dividend Yield              | 0.5%                 |
+| EPS                         | ₹28.04               |
+| Beta                        | 0.476                |
+| 52 Week High                | ₹978.80              |
+| 52 Week Low                 | ₹645.10              |
+
+### Income Statement Summary
+| Metric                                      | Latest Quarter (in ₹)        |
+|---------------------------------------------|-------------------------------|
+| Net Income From Continuing Operations        | ₹166,378,200,000             |
+| Total Revenue                               | ₹423,563,300,000             |
+| Net Interest Income                          | ₹364,186,900,000             |
+| Interest Income                              | ₹611,894,800,000             |
+| Interest Expense                             | ₹247,707,900,000             |
+| Basic EPS                                   | ₹26.894                       |
+| Diluted EPS                                 | ₹26.82                        |
+| Operating Expense                            | ₹122,929,800,000             |
+| Tax Provision                                | ₹53,001,500,000              |
+| Net Income (Including Non-controlling Interests) | ₹167,794,800,000         |
+
+**Summary:**
+Bajaj Finance Limited's current stock price is ₹876. The company operates in the financial services sector with a strong market capitalization of approximately ₹5.44 trillion. The PE ratio stands at 21.64 and a moderate dividend yield of 0.5%. The latest income statement reflects robust revenue of approximately ₹423.56 billion and a net income of around ₹166.38 billion for the latest quarter. Overall, the metrics indicate a healthy financial position with growth potential.

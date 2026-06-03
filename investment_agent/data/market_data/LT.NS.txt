@@ -1,0 +1,43 @@
+Here's the latest market data and summaries related to Larsen & Toubro Limited (LT.NS):
+
+### Current Stock Price
+| Symbol | Price      |
+|--------|------------|
+| LT.NS  | ₹3552.00   |
+
+### Analyst Recommendations Summary
+| Period      | Strong Buy | Buy | Hold | Sell | Strong Sell |
+|-------------|------------|-----|------|------|--------------|
+| Current     | 7          | 19  | 3    | 0    | 1            |
+| Last Month  | 7          | 19  | 3    | 0    | 1            |
+| 2 Months Ago| 7          | 20  | 3    | 0    | 1            |
+| 3 Months Ago| 8          | 20  | 3    | 0    | 1            |
+
+### Stock Fundamentals Summary
+| Metric                  | Value               |
+|-------------------------|---------------------|
+| Company Name            | Larsen & Toubro Ltd |
+| Sector                  | Industrials         |
+| Industry                | Engineering & Construction |
+| Market Capitalization    | ₹4.89 Trillion      |
+| Price-to-Earnings Ratio | 34.02               |
+| Price-to-Book Ratio     | 5.00                |
+| Dividend Yield           | 0.96%               |
+| Earnings Per Share (EPS) | ₹115.45             |
+| Beta                    | 0.497               |
+| 52-Week High            | ₹3963.50            |
+| 52-Week Low             | ₹2965.30            |
+
+### Recent Income Statements Summary
+| Metric                                          | Latest (₹)          | Previous (₹)       | Two Periods Ago (₹) |
+|-------------------------------------------------|---------------------|---------------------|---------------------|
+| Total Revenue                                   | 2,542,086,500,000   | 2,191,156,900,000   | 1,816,614,200,000   |
+| Cost of Revenue                                 | 1,711,688,900,000   | 1,462,123,800,000   | 1,166,152,700,000   |
+| Gross Profit                                    | 830,397,600,000     | 729,033,100,000     | 650,461,500,000     |
+| Operating Revenue                                | 2,542,086,500,000   | 2,191,156,900,000   | 1,816,614,200,000   |
+| Operating Income                                 | 265,123,900,000     | 217,310,800,000     | 195,014,800,000     |
+| Net Income From Continuing Operations            | 150,371,100,000     | 130,591,100,000     | 104,707,200,000     |
+| Diluted EPS                                     | ₹109.28             | ₹93.88              | ₹74.45              |
+| Basic EPS                                       | ₹109.36             | ₹93.96              | ₹74.51              |
+
+This summary provides a comprehensive view of the current market standing, analyst outlook, stock fundamentals, and recent income performance for LT.NS.

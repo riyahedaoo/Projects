@@ -1,0 +1,37 @@
+Here's the latest macro update data for **Reliance Industries Limited (RELIANCE.NS)**:
+
+### Current Stock Price
+| Metric           | Value     |
+|------------------|-----------|
+| Stock Price      | ₹1383.80  |
+
+### Company Fundamentals
+| Metric                      | Value                   |
+|-----------------------------|-------------------------|
+| Company Name                | Reliance Industries Ltd. |
+| Sector                      | Energy                  |
+| Industry                    | Oil & Gas Refining & Marketing |
+| Market Cap                  | ₹18,726,273,417,216    |
+| P/E Ratio                   | 19.26                   |
+| P/B Ratio                   | 2.22                    |
+| Dividend Yield               | 0.4%                    |
+| EPS                         | ₹60.24                  |
+| Beta                        | 0.218                   |
+| 52-Week High                | ₹1551.00                |
+| 52-Week Low                 | ₹1114.85                |
+
+### Income Statement Highlights
+| Metric                                       | Latest Value           | Previous Value         |
+|----------------------------------------------|------------------------|-------------------------|
+| Total Revenue                                | ₹9,646,930,000,000    | ₹9,010,640,000,000     |
+| Total Expenses                               | ₹8,523,850,000,000    | ₹7,896,630,000,000     |
+| Net Income                                   | ₹696,480,000,000      | ₹696,210,000,000       |
+| Basic EPS                                    | ₹51.47                 | ₹51.45                  |
+| Operating Income                              | ₹1,123,080,000,000    | ₹1,114,010,000,000     |
+| EBITDA                                       | ₹1,834,220,000,000    | ₹1,786,770,000,000     |
+| Gross Profit                                 | ₹2,818,680,000,000    | ₹2,648,890,000,000     |
+
+**Summary:**
+Reliance Industries, a major player in the energy sector, is currently trading at ₹1383.80 with a market capitalization exceeding ₹18 trillion. The stock has a P/E ratio of 19.26 and a solid dividend yield of 0.4%. The total revenue for the latest quarter stands at approximately ₹9.65 trillion, leading to a net income of around ₹696.48 billion, showcasing a stable financial performance in recent periods.
+
+This data highlights Reliance's continued prominence in its industry amid fluctuating market conditions.

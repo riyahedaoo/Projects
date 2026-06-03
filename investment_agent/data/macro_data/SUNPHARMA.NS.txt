@@ -1,0 +1,32 @@
+Here's the latest macro update data for **Sun Pharmaceutical Industries Limited (SUNPHARMA.NS)**:
+
+### Current Stock Price:
+| Data | Value |
+|------|-------|
+| Current Stock Price | ₹1601.20 |
+
+### Company Fundamentals:
+| Metric | Value |
+|--------|-------|
+| Company Name | Sun Pharmaceutical Industries Limited |
+| Sector | Healthcare |
+| Industry | Drug Manufacturers - Specialty & Generic |
+| Market Cap | ₹3,841,807,089,664 |
+| P/E Ratio | 48.996 |
+| P/B Ratio | 5.320 |
+| Dividend Yield | 1.0% |
+| EPS (Earnings Per Share) | ₹43.37 |
+| Beta | 0.313 |
+| 52-Week High | ₹1960.35 |
+| 52-Week Low | ₹1553.05 |
+
+### Income Statement Highlights:
+- **Total Revenue**: ₹520,412,500,000
+- **Gross Profit**: ₹398,437,400,000
+- **Operating Income**: ₹125,812,000,000
+- **Net Income from Continuing Operation**: ₹109,290,400,000
+- **Diluted EPS**: ₹45.6
+- **Total Expenses**: ₹394,600,500,000
+
+### Summary:
+Sun Pharmaceutical Industries Limited is a key player in the healthcare sector with a strong market capitalization exceeding ₹3.8 trillion. The current stock price stands at ₹1601.20. While the P/E ratio indicates a relatively high valuation, the company maintains a solid dividend yield and a balanced book as evidenced by its low beta. The recent income statements reflect healthy revenue and profitability growth, with net income rising significantly compared to previous years, denoting potential for consistent performance in the specialty and generic drug markets.

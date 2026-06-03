@@ -1,0 +1,53 @@
+### Latest Market Data for Bharti Airtel Limited (BHARTIARTL.NS)
+
+| **Description**               | **Value**             |
+|-------------------------------|-----------------------|
+| Current Stock Price           | ₹1903.70              |
+| Market Cap                    | ₹11.41 Trillion       |
+| P/E Ratio                     | 28.27                 |
+| P/B Ratio                     | 9.68                  |
+| Dividend Yield                | 0.84%                 |
+| EPS                           | ₹59.05                |
+| Beta                          | 0.155                 |
+| 52-Week High                  | ₹2045.80              |
+| 52-Week Low                   | ₹1511.00              |
+
+### Analyst Recommendations
+
+| **Recommendation** | **Current (0M)** | **Last Month (-1M)** | **2 Months Ago (-2M)** | **3 Months Ago (-3M)** |
+|---------------------|------------------|----------------------|-------------------------|-------------------------|
+| Strong Buy          | 7                | 8                    | 8                       | 9                       |
+| Buy                 | 21               | 22                   | 22                      | 22                      |
+| Hold                | 3                | 3                    | 4                       | 4                       |
+| Sell                | 2                | 2                    | 1                       | 1                       |
+| Strong Sell         | 3                | 1                    | 1                       | 1                       |
+
+### Stock Fundamentals
+
+| **Fundamental Data**        | **Value**                   |
+|-----------------------------|-----------------------------|
+| Company Name                | Bharti Airtel Limited       |
+| Sector                      | Communication Services       |
+| Industry                    | Telecom Services             |
+| Market Capitalization       | ₹11.41 Trillion              |
+| Price to Earnings Ratio     | 28.27                       |
+| Price to Book Ratio         | 9.68                        |
+| Dividend Yield              | 0.84%                       |
+| Earnings Per Share (EPS)    | ₹59.05                      |
+| Beta                        | 0.155                       |
+| 52-Week High                | ₹2045.80                    |
+| 52-Week Low                 | ₹1511.00                    |
+
+### Recent Income Statements
+
+| **Income Statement Item**                           | **Q2 2023**         | **Q2 2022**       | **Q2 2021**        | **Q2 2020**         |
+|----------------------------------------------------|---------------------|-------------------|---------------------|---------------------|
+| Total Revenue                                       | ₹1,729.85 Billion    | ₹1,499.82 Billion  | ₹1,391.45 Billion    | ₹1,165.47 Billion    |
+| Cost of Revenue                                    | ₹568.34 Billion      | ₹535.52 Billion    | ₹512.73 Billion      | ₹454.05 Billion      |
+| Gross Profit                                       | ₹1,161.51 Billion    | ₹964.30 Billion    | ₹878.72 Billion      | ₹711.42 Billion      |
+| Total Operating Expenses                            | ₹678.15 Billion      | ₹591.99 Billion    | ₹526.73 Billion      | ₹463.80 Billion      |
+| Operating Income                                   | ₹483.37 Billion      | ₹372.32 Billion    | ₹351.99 Billion      | ₹247.62 Billion      |
+| Net Income From Continuous Operations              | ₹335.56 Billion      | ₹74.67 Billion     | ₹83.46 Billion       | ₹42.55 Billion       |
+| Diluted Earnings Per Share (EPS)                  | ₹56.04               | ₹12.80             | ₹14.57               | ₹7.63                |
+
+This summary provides an overview of Bharti Airtel Limited's market performance, analyst sentiment, key fundamentals, and recent income results.

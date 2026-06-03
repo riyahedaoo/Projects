@@ -1,0 +1,54 @@
+Here's the latest market data and analysis for **Adani Ports and Special Economic Zone Limited (ADANIPORTS.NS)**:
+
+### Current Market Data
+| Metric                   | Value          |
+|--------------------------|----------------|
+| Current Stock Price      | ₹1313.40       |
+
+### Analyst Recommendations
+| Recommendation Category | Current Count | Last Month Count | Two Months Ago Count | Three Months Ago Count |
+|-------------------------|---------------|-------------------|----------------------|------------------------|
+| Strong Buy              | 2             | 2                 | 3                    | 4                      |
+| Buy                     | 16            | 15                | 12                   | 12                     |
+| Hold                    | 0             | 0                 | 0                    | 0                      |
+| Sell                    | 0             | 0                 | 0                    | 0                      |
+| Strong Sell             | 0             | 0                 | 0                    | 0                      |
+
+**Summary of Analyst Recommendations:**
+- The analysts currently show a total of 18 recommendations indicating a bullish sentiment with 2 strong buys and 16 buys.
+- There are no holds, sells, or strong sells reported in the last three months.
+
+### Stock Fundamentals
+| Metric                | Value                |
+|-----------------------|----------------------|
+| Company Name          | Adani Ports and Special Economic Zone Limited |
+| Sector                | Industrials          |
+| Industry              | Marine Shipping      |
+| Market Cap (₹)       | 2,837,338,128,384    |
+| P/E Ratio             | 39.30                |
+| P/B Ratio             | 4.56                 |
+| Dividend Yield        | 0.53%                |
+| EPS                   | 52.22                |
+| Beta                  | 0.443                |
+| 52-Week High (₹)     | 1499.50              |
+| 52-Week Low (₹)      | 995.65               |
+
+### Recent Income Statements
+| Metric                                    | Q4 FY2023 (Latest)  | Q4 FY2022 (Previous) |
+|-------------------------------------------|----------------------|-----------------------|
+| Total Revenue (₹)                        | 304,753,300,000      | 267,105,600,000       |
+| Cost of Revenue (₹)                      | 120,909,500,000      | 113,117,900,000       |
+| Gross Profit (₹)                         | 183,843,800,000      | 153,987,700,000       |
+| Operating Income (₹)                     | 141,183,700,000      | 121,532,000,000       |
+| EBITDA (₹)                               | 200,952,300,000      | 166,937,000,000       |
+| Net Income (₹)                           | 110,923,100,000      | 81,106,400,000        |
+| Basic EPS (₹)                            | 51.35                | 37.55                 |
+| Total Expenses (₹)                       | 163,569,600,000      | 145,573,600,000       |
+| Diluted Average Shares (Count)           | 2,160,138,945        | 2,160,138,945         |
+
+### Summary of Income Statements:
+- The latest quarter shows significant growth in total revenue, increasing from ₹267.1 billion in Q4 FY2022 to ₹304.8 billion in Q4 FY2023.
+- Net income also saw an increase from ₹81.1 billion to ₹110.9 billion over the same period, indicating improved profitability.
+- The EPS rose from ₹37.55 to ₹51.35, reflecting a stronger earnings position for shareholders.
+
+Let me know if you need any further details or analysis!

@@ -1,0 +1,28 @@
+Here's a summary of the latest stock update and market information for Bharti Airtel (BHARTIARTL.NS):
+
+### Current Stock Price
+| Symbol         | Current Price (INR) |
+|----------------|---------------------|
+| BHARTIARTL.NS  | 1903.7              |
+
+### Latest Company News
+
+1. **India's Bharti Airtel posts quarterly profit jump on tariff gains**
+   - **Date**: August 5, 2025
+   - **Summary**: Bharti Airtel reported a consolidated net profit of 59.48 billion rupees ($677.73 million) for the quarter ending June 30, marking growth from 41.6 billion rupees a year ago. This is the fifth consecutive quarter of profit growth. The Average Revenue Per User (ARPU) rose 2% sequentially and 18.5% year-on-year to 250 rupees. Tariff increases by major mobile carriers including Airtel in July 2024 indicate a shift towards monetization.
+   - **Read more**: [Reuters Article](https://finance.yahoo.com/news/indias-bharti-airtel-posts-quarterly-114249911.html)
+   ![](https://media.zenfs.com/en/reuters.com/2550fc6fa59e84ac3d9ff824436cbb31)
+
+2. **India's Bharti Airtel launches cloud, AI services for businesses, telcos**
+   - **Date**: August 4, 2025
+   - **Summary**: Airtel's digital unit Xtelify launched a new cloud platform and AI software aimed at improving service quality and increasing ARPU for telecom operators. The new offerings include infrastructure services and partnerships with Singtel, Globe Telecom, and Airtel Africa.
+   - **Read more**: [Reuters Article](https://finance.yahoo.com/news/indias-bharti-airtel-launches-cloud-092221478.html)
+   ![](https://media.zenfs.com/en/reuters-finance.com/0c383637e19224a206696e9517a7d18b)
+
+3. **Perplexity sees India as a shortcut in its race against OpenAI**
+   - **Date**: July 18, 2025
+   - **Summary**: Perplexity is expanding operations in India to enhance competition with OpenAI in AI market dynamics.
+   - **Read more**: [TechCrunch Article](https://finance.yahoo.com/news/perplexity-sees-india-shortcut-race-042934996.html)
+   ![](https://media.zenfs.com/en/techcrunch_finance_785/cc6e65638327caf1852fa325529ad962)
+
+In conclusion, Bharti Airtel continues to show strong profit growth and expansion into new technology services, alongside strategic pricing in a competitive market.

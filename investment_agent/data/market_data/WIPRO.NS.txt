@@ -1,0 +1,45 @@
+The latest market data and a detailed summary for Wipro Limited (WIPRO.NS) are presented below:
+
+### Latest Market Data
+| Metric                    | Value             |
+|---------------------------|-------------------|
+| Current Stock Price       | ₹251.75           |
+
+### Analyst Recommendations
+| Period         | Strong Buy | Buy | Hold | Sell | Strong Sell |
+|----------------|------------|-----|------|------|--------------|
+| Current        | 6          | 4   | 14   | 7    | 12           |
+| 1 Month Ago    | 6          | 3   | 15   | 7    | 12           |
+| 2 Months Ago   | 6          | 3   | 16   | 6    | 12           |
+| 3 Months Ago   | 6          | 3   | 15   | 7    | 12           |
+
+**Summary**: Analysts show a mixed sentiment on Wipro, with 6 recommending a strong buy, and 14 suggesting a hold.
+
+### Stock Fundamentals
+| Metric                       | Value                  |
+|------------------------------|------------------------|
+| Company Name                 | Wipro Limited          |
+| Sector                       | Technology             |
+| Industry                     | Information Technology Services |
+| Market Cap                   | ₹2,636.40 billion      |
+| PE Ratio                     | 9.96                   |
+| PB Ratio                     | 3.03                   |
+| Dividend Yield               | 4.36%                  |
+| EPS                          | ₹12.83                 |
+| Beta                         | 0.596                  |
+| 52 Week High                 | ₹324.60                |
+| 52 Week Low                  | ₹228.00                |
+
+### Recent Income Statements
+| Period                       | Q1 2022 (Mar '22) | Q1 2023 (Mar '23) |
+|------------------------------|--------------------|--------------------|
+| Total Revenue                | ₹890.88 billion     | ₹897.60 billion     |
+| Gross Profit                 | ₹273.08 billion     | ₹266.10 billion     |
+| Operating Income              | ₹150.69 billion     | ₹133.73 billion     |
+| Net Income                   | ₹131.35 billion     | ₹110.45 billion     |
+| Diluted EPS                  | ₹12.52              | ₹10.41              |
+| Total Expenses               | ₹740.20 billion     | ₹763.87 billion     |
+| Net Interest Income          | ₹12.44 billion      | ₹6.93 billion       |
+| EBITDA                       | ₹213.78 billion     | ₹189.54 billion     |
+
+These highlights provide an overview of Wipro's current position, with favorable conditions in its fundamentals but mixed analyst sentiment regarding its stock performance.

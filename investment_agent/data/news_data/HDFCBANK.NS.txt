@@ -1,0 +1,16 @@
+Here are the latest stock update and news for HDFCBANK.NS:
+
+### Current Stock Price
+| Stock Symbol  | Current Price (INR) |
+|---------------|----------------------|
+| HDFCBANK.NS   | 972.30               |
+
+### Latest News Articles
+| Title                                                                                       | Summary                                                                                       | Published Date          | Source                  | Link                                                                                   |
+|---------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|-------------------------|-------------------------|----------------------------------------------------------------------------------------|
+| [BAP vs. HDB: Which Stock Should Value Investors Buy Now?](https://finance.yahoo.com/news/bap-vs-hdb-stock-value-154003134.html) | BAP vs. HDB: Which Stock Is the Better Value Option?                                          | August 22, 2025        | Zacks                   | [Read More](https://finance.yahoo.com/news/bap-vs-hdb-stock-value-154003134.html)   |
+| [Asian Equities Traded in the US](https://finance.yahoo.com/news/asian-equities-traded-us-american-151216092.html) | Asian equities traded in the US as American depositary receipts were slightly higher.        | August 21, 2025        | MT Newswires            | [Read More](https://finance.yahoo.com/news/asian-equities-traded-us-american-151216092.html) |
+| [S&P Global upgrades India's sovereign credit ratings to "BBB"](https://sg.finance.yahoo.com/news/p-global-upgrades-indias-sovereign-093931498.html) | The ratings upgrade from S&P reflects the impact of prudent fiscal policy.                    | August 14, 2025        | Reuters                 | [Read More](https://sg.finance.yahoo.com/news/p-global-upgrades-indias-sovereign-093931498.html) |
+
+### Summary
+HDFCBANK.NS is currently trading at ₹972.30. Recent news highlights include a comparative analysis of HDFCBANK with another stock, updates on trends in Asian equities in the US, and an upgrade of India's sovereign credit ratings by S&P Global, reflecting improved fiscal policies.

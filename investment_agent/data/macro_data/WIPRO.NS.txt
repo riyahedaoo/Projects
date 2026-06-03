@@ -1,0 +1,53 @@
+Here is the latest macro update data for Wipro Limited (WIPRO.NS):
+
+### Current Stock Price
+| Metric              | Value     |
+|---------------------|-----------|
+| Stock Price         | ₹251.75   |
+
+### Company Fundamentals
+| Metric              | Value                    |
+|---------------------|--------------------------|
+| Company Name        | Wipro Limited            |
+| Sector              | Technology               |
+| Industry            | Information Technology Services |
+| Market Cap          | ₹2,636.40 Billion        |
+| P/E Ratio           | 9.96                     |
+| P/B Ratio           | 3.03                     |
+| Dividend Yield      | 4.36%                    |
+| EPS                 | ₹12.83                   |
+| Beta                | 0.60                     |
+| 52-Week High        | ₹324.60                  |
+| 52-Week Low         | ₹228.00                  |
+
+### Recent Income Statements Summary
+#### Total Revenue (Latest Quarter)
+- **Total Revenue**: ₹890.88 Billion 
+- **Gross Profit**: ₹273.08 Billion
+- **Operating Income**: ₹150.69 Billion
+- **Net Income**: ₹131.35 Billion
+
+#### Key Financial Metrics
+| Metric                            | Latest Quarter Value |
+|-----------------------------------|---------------------|
+| EBITDA                             | ₹213.78 Billion     |
+| Net Income From Continuing Operations | ₹131.35 Billion     |
+| Diluted EPS                       | ₹12.52              |
+| Basic EPS                         | ₹12.56              |
+| Total Expenses                    | ₹740.20 Billion     |
+
+**Profitability Trends**:
+- **Total Unusual Items**: ₹11.58 Billion
+- **Tax Provision**: ₹42.78 Billion
+- **Pretax Income**: ₹174.96 Billion
+
+**Historical Data Comparison (for latest quarter)**:
+- **Total Revenue (Previous Quarter)**: ₹897.60 Billion
+- **Net Income (Previous Quarter)**: ₹110.45 Billion
+
+### Summary
+Wipro Limited is currently trading at ₹251.75, showcasing strong fundamentals with a market cap of over ₹2.63 trillion. The company has a favorable P/E ratio of 9.96 and yields a dividend of 4.36%. The latest revenue figures highlight a total revenue of ₹890.88 billion with a significant increase in net income at ₹131.35 billion compared to the previous quarter. The company's performance in the technology sector continues to show resilience.
+
+The above metrics indicate that Wipro is maintaining a competitive position within the IT services industry, though the stock has seen significant volatility over the past year, with a 52-week price range between ₹228 and ₹324. 
+
+This information can be organized for reporting or further analysis based on your needs.

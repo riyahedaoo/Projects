@@ -1,0 +1,16 @@
+Here is the latest market data and news update for Adani Ports (ADANIPORTS.NS):
+
+### Current Stock Price
+| Stock Symbol     | Current Price (INR) |
+|------------------|---------------------|
+| ADANIPORTS.NS    | 1313.4              |
+
+### Latest News
+| Title                                                                 | Summary                                                                                                                   | Publication Date       | Source                                        |
+|-----------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------|------------------------|-----------------------------------------------|
+| [India's Adani Ports posts quarterly profit rise on cargo volume growth](https://finance.yahoo.com/news/indias-adani-ports-posts-quarterly-081910900.html)                             | Adani Ports reported a rise in quarterly profit attributed to increased cargo volumes, achieving record revenues particularly at its Haifa port since its acquisition in 2022. | August 5, 2025         | Reuters                                       |
+| [Update: Market Chatter: Mitsubishi UFJ in Talks With Adani Units to Offer $250 Million Offshore Loans](https://finance.yahoo.com/news/market-chatter-mitsubishi-ufj-talks-110732429.html)   | Mitsubishi UFJ Financial Group is in discussions with Adani Group to provide offshore loans.                              | July 10, 2025          | MT Newswires                                 |
+| [Market Chatter: Mitsubishi UFJ in Talks With Adani Units to Offer $250 Million Offshore Loans](https://finance.yahoo.com/news/market-chatter-mitsubishi-ufj-talks-135512364.html) | Another update on ongoing negotiations by Mitsubishi UFJ to offer financial support to Adani Group units.                  | July 9, 2025           | MT Newswires                                 |
+
+### Summary
+Adani Ports is currently priced at 1313.4 INR. Recent news highlights a successful quarter for the company, boosted by an increase in cargo volumes and record revenues in Haifa port, as well as ongoing talks with Mitsubishi UFJ regarding a loan. The company is actively involved in shaping its financial future through these strategic partnerships.

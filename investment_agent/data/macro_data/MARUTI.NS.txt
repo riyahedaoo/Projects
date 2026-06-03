@@ -1,0 +1,37 @@
+Here's the latest macro update data for Maruti Suzuki India Limited (MARUTI.NS):
+
+### Current Stock Price
+| Symbol   | Price    |
+|---------|----------|
+| MARUTI.NS | ₹14,720.00 |
+
+### Company Fundamentals
+| Metric              | Value                 |
+|---------------------|-----------------------|
+| Company Name        | Maruti Suzuki India Ltd |
+| Sector              | Consumer Cyclical     |
+| Industry            | Auto Manufacturers     |
+| Market Cap          | ₹4,628,012,335,104   |
+| P/E Ratio           | 28.21                 |
+| P/B Ratio           | 4.81                  |
+| Dividend Yield      | 0.92%                 |
+| EPS (Earnings Per Share) | ₹462.02            |
+| Beta                | 0.19                  |
+| 52-Week High        | ₹14,825.00            |
+| 52-Week Low         | ₹10,725.00            |
+
+### Recent Income Statement Highlights
+| Metric                          | Recent Value         |
+|---------------------------------|----------------------|
+| Total Revenue                   | ₹1,451,099,000,000   |
+| Gross Profit                    | ₹379,940,000,000     |
+| Operating Income                 | ₹145,481,000,000     |
+| Net Income (from Continuing Operations) | ₹145,002,000,000   |
+| Diluted EPS                     | ₹461.20              |
+| Total Expenses                  | ₹1,305,618,000,000   |
+| EBITDA                           | ₹254,224,000,000     |
+
+### Summary
+Maruti Suzuki India Limited is a dominant player in the auto manufacturing industry, with a solid market capitalization of approximately ₹4.63 trillion. The company has demonstrated consistent earnings with a current EPS of ₹462.02. The stock price recently stands at ₹14,720, close to its 52-week high, indicating strong market performance. The P/E ratio of 28.21 suggests investors might be paying a premium for future earnings. Overall, Maruti's fundamentals appear solid, making it an attractive prospect within the consumer cyclical sector.
+
+This summarization compiles the relevant macro update data for Maruti Suzuki.

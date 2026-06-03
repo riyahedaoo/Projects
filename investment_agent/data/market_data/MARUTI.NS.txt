@@ -1,0 +1,40 @@
+Here's the latest market data for Maruti Suzuki India Limited (symbol: MARUTI.NS):
+
+### Current Stock Price
+| Stock Symbol | Current Price (INR) |
+|--------------|-----------------------|
+| MARUTI.NS    | 14,720.00             |
+
+### Analyst Recommendations
+| Recommendation Type | Current | Previous (1 Month Ago) | Previous (2 Months Ago) | Previous (3 Months Ago) |
+|---------------------|---------|------------------------|-------------------------|--------------------------|
+| Strong Buy          | 7       | 6                      | 6                       | 6                        |
+| Buy                 | 25      | 26                     | 27                      | 27                       |
+| Hold                | 6       | 6                      | 5                       | 5                        |
+| Sell                | 1       | 1                      | 1                       | 1                        |
+| Strong Sell         | 1       | 1                      | 1                       | 1                        |
+
+### Stock Fundamentals
+| Attribute               | Value                 |
+|-------------------------|-----------------------|
+| Company Name            | Maruti Suzuki India Limited |
+| Sector                  | Consumer Cyclical     |
+| Industry                | Auto Manufacturers     |
+| Market Capitalization    | ₹4,628,012,335,104   |
+| P/E Ratio               | 28.21                 |
+| P/B Ratio               | 4.81                  |
+| Dividend Yield          | 0.92%                 |
+| EPS                     | 462.02                |
+| Beta                    | 0.189                 |
+| 52-Week High            | ₹14,825.00            |
+| 52-Week Low             | ₹10,725.00            |
+
+### Recent Income Statements (in INR)
+| Period        | Total Revenue  | Cost of Revenue   | Gross Profit      | Operating Income   | Net Income       | Diluted EPS |
+|---------------|----------------|--------------------|-------------------|-------------------|------------------|-------------|
+| Latest (Current) | 1,451,099,000,000  | 1,071,159,000,000 | 379,940,000,000  | 145,481,000,000  | 145,002,000,000 | 461.2       |
+| Previous (1 Month Ago) | 1,349,217,000,000  | 994,802,000,000   | 354,415,000,000  | 132,705,000,000  | 134,882,000,000 | 429.01      |
+| Previous (2 Months Ago) | 1,137,648,000,000  | 904,815,000,000   | 232,833,000,000  | 82,630,000,000   | 82,637,000,000  | 262.84      |
+| Previous (3 Months Ago) | 851,688,000,000    | 694,313,000,000   | 157,375,000,000  | 29,823,000,000   | 38,795,000,000  | 128.43      |
+
+This summary provides a comprehensive view of Maruti Suzuki's current market situation, analyst outlook, fundamental metrics, and recent income performance based on the latest available data.

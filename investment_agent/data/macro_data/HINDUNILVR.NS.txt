@@ -1,0 +1,33 @@
+Here is the latest macro update data for Hindustan Unilever Limited (HINDUNILVR.NS):
+
+### Current Stock Price
+| Stock Price   |
+|---------------|
+| ₹ 2692.70     |
+
+### Company Fundamentals
+| Company Name               | Sector               | Industry                  | Market Cap      | P/E Ratio | P/B Ratio | Dividend Yield | EPS  | Beta |
+|----------------------------|----------------------|---------------------------|------------------|-----------|-----------|-----------------|-----|------|
+| Hindustan Unilever Limited  | Consumer Defensive  | Household & Personal Products | ₹ 6326.74 Billion | 52.53     | 12.81     | 1.78%          | 46.04 | 0.37 |
+
+### Income Statement Summary
+| Metric                                              | Latest Period Value (in ₹) | Previous Period Value (in ₹) |
+|-----------------------------------------------------|-----------------------------|-------------------------------|
+| Total Revenue                                       | 622,880,000,000.00            | 609,660,000,000.00            |
+| Gross Profit                                        | 304,290,000,000.00            | 300,740,000,000.00            |
+| Operating Income                                    | 134,960,000,000.00            | 134,470,000,000.00            |
+| Net Income from Continuing Operations                | 106,490,000,000.00            | 102,770,000,000.00            |
+| EBITDA                                              | 161,730,000,000.00            | 154,760,000,000.00            |
+| Diluted EPS                                         | 45.32                        | 43.74                         |
+| Total Expenses                                      | 487,920,000,000.00            | 475,190,000,000.00            |
+| Tax Provision                                       | 37,440,000,000.00             | 36,440,000,000.00             |
+
+### 52-Week Highs and Lows
+| 52-Week High | 52-Week Low |
+|--------------|-------------|
+| ₹ 3035.00    | ₹ 2136.00   |
+
+### Summary
+Hindustan Unilever Limited is a significant player in the Consumer Defensive sector, particularly in the Household & Personal Products industry. The stock is currently trading at ₹ 2692.70. The company shows a strong market capitalization of ₹ 6326.74 billion, accompanied by a P/E ratio of 52.53. The latest reported net income stands at approximately ₹ 106.49 billion, with a total revenue of ₹ 622.88 billion, indicating overall growth. The EPS of ₹ 46.04 reflects its profitability, and the dividend yield of 1.78% provides some return to investors. The stock has shown considerable stability with a beta of 0.37. 
+
+This comprehensive financial snapshot indicates that Hindustan Unilever remains a robust entity in its industry, showcasing consistent growth and profitability metrics.

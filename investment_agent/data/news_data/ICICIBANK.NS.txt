@@ -1,0 +1,20 @@
+Here is the latest stock update and news summary for ICICI Bank (ICICIBANK.NS):
+
+### Current Stock Price
+| Stock Symbol    | Current Price (INR) |
+|------------------|---------------------|
+| ICICIBANK.NS     | 1415.00             |
+
+### Latest News Headlines
+
+| Title                                                                                      | Summary                                                                                                                 | Publication Date          | Source      |
+|--------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|---------------------------|-------------|
+| [JPMorgan Agrees to Pay $330M to Resolve 1MDB AML Allegations](https://finance.yahoo.com/news/jpmorgan-agrees-pay-330m-resolve-121600506.html) | JPMorgan is set to pay $330M to settle a Malaysian lawsuit related to money laundering claims without admitting liability. | August 25, 2025           | Zacks       |
+| [India's Nazara Tech set for record two-day fall after India moves to ban online money games](https://finance.yahoo.com/news/indias-nazara-tech-set-record-074810818.html) | Nazara's stock fell 9.5% on Thursday, after already declining 13% on Wednesday, leading to a price target reduction by ICICI Securities. | August 21, 2025           | Reuters     |
+| [Asian Equities Traded in the US as American Depositary Receipts Open Week Flat in Monday Trading](https://finance.yahoo.com/news/asian-equities-traded-us-american-144911428.html) | American Depositary Receipts showed a marginal increase, indicating mild positive sentiment in global markets.           | August 18, 2025           | MT Newswires|
+
+### Summary
+- The current stock price of ICICI Bank is ₹1415.00.
+- Recent news includes JPMorgan's settlement regarding money laundering allegations, Nazara Tech's significant stock decline due to regulatory changes in India, and a general positive trend in Asian equities traded in the US.
+
+This summarization captures the key financial indicators and relevant market news surrounding ICICI Bank.

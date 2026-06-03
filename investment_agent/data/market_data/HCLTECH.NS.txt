@@ -1,0 +1,45 @@
+Here is the latest market data for HCL Technologies Limited (HCLTECH.NS), along with a summary of analyst recommendations, stock fundamentals, and recent income statements.
+
+### Latest Market Data
+| Metric                 | Value        |
+|------------------------|--------------|
+| Current Stock Price    | ₹1489.3      |
+
+### Analyst Recommendations
+| Recommendation   | Current Period | Previous Period |
+|------------------|----------------|-----------------|
+| Strong Buy       | 9              | 9               |
+| Buy              | 8              | 8               |
+| Hold             | 17             | 18              |
+| Sell             | 2              | 2               |
+| Strong Sell      | 7              | 7               |
+
+### Stock Fundamentals
+| Metric                 | Value            |
+|------------------------|------------------|
+| Company Name           | HCL Technologies Limited |
+| Sector                 | Technology        |
+| Industry               | Information Technology Services |
+| Market Capitalization   | ₹4,034.98 Billion |
+| P/E Ratio              | 21.20            |
+| P/B Ratio              | 494.78           |
+| Dividend Yield         | 3.62%            |
+| EPS                    | ₹62.55           |
+| Beta                   | 0.23             |
+| 52-Week High           | ₹2012.20         |
+| 52-Week Low            | ₹1302.75         |
+
+### Recent Income Statements
+| Metric                                  | Q4 2023 (Latest) | Q4 2022 (Previous) |
+|-----------------------------------------|-------------------|---------------------|
+| Total Revenue                           | ₹1,170.55 Billion | ₹1,099.13 Billion    |
+| Cost of Revenue                         | ₹687.83 Billion   | ₹642.77 Billion      |
+| Gross Profit                            | ₹482.72 Billion   | ₹456.36 Billion      |
+| Operating Revenue                       | ₹1,170.55 Billion | ₹1,099.13 Billion    |
+| Operating Income                        | ₹214.20 Billion   | ₹200.25 Billion      |
+| Total Expenses                          | ₹956.35 Billion   | ₹898.88 Billion      |
+| Net Income from Continuing Operations    | ₹173.90 Billion   | ₹157.02 Billion      |
+| Basic EPS                               | ₹64.16            | ₹57.99               |
+| Diluted EPS                             | ₹64.09            | ₹57.86               |
+
+In summary, HCL Technologies is currently valued positively by analysts, with a strong buy and buy recommendations. The company showcases solid growth in revenue and net income, reflecting its strong position in the technology sector.

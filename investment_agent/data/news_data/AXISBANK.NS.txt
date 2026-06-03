@@ -1,0 +1,20 @@
+Here's the latest stock update and market data for Axis Bank (AXISBANK.NS):
+
+### Current Stock Price
+| Symbol       | Price      |
+|--------------|------------|
+| AXISBANK.NS  | ₹1051.00   |
+
+### Recent News Headlines
+| Title                                                                                                                | Summary                                                                                                                                                                                                          | Publication Date           | Source           |
+|----------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------|------------------|
+| [India retail credit squeeze threatens central bank's consumption revival hopes](https://finance.yahoo.com/news/india-retail-credit-squeeze-threatens-133916391.html) | Indian lenders are tightening retail credit, potentially undermining the central bank's efforts to boost consumption following recent rate cuts.                                                                    | July 29, 2025             | Reuters          |
+| [Axis Bank Ltd (FRA:UZC) Q1 2026 Earnings Call Highlights: Strong Profit Growth Amid Asset ...](https://finance.yahoo.com/news/axis-bank-ltd-fra-uzc-070746205.html) | The bank reported strong operating profit and non-interest income growth, while facing some challenges related to asset quality.                                                                                 | July 18, 2025             | GuruFocus.com     |
+| [India's Axis Bank tumbles on disappointing June quarter, asset quality woes](https://finance.yahoo.com/news/indias-axis-bank-slumps-first-035154236.html)       | The bank experienced a decline in quarterly profits due to a rise in bad loans, leading to a significant drop in stock price, marking its worst performance in six months.                                         | July 18, 2025             | Reuters          |
+
+### Summary of Results
+- The current stock price for Axis Bank is ₹1051.00.
+- Recent reports indicate that the bank faces challenges such as a pullback in retail credit and asset quality issues, affecting its stock performance and profit margins.
+- Despite these concerns, there are notes of strong profit growth reported in its Q1 2026 earnings highlights.
+
+This captures the key information about Axis Bank's market performance and relevant news updates.

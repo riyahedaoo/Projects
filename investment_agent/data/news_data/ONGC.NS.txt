@@ -1,0 +1,14 @@
+Here is a summary of the latest stock update and news for ONGC.NS:
+
+**Current Stock Price**:
+- **ONGC.NS**: ₹234.30
+
+**Latest News Summary**:
+
+| **Date**       | **Title**                                                                                     | **Summary**                                                                                                                                                                                                           | **Source** |
+|----------------|----------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
+| 2025-08-26     | India's ONGC plans to set up trading unit for crude, refined fuels for group firms         | ONGC is planning to establish a trading unit for crude and refined fuels of its group companies, with discussions ongoing on the necessary modalities like legal issues.                                             | [Reuters](https://finance.yahoo.com/news/indias-ongc-plans-set-trading-083417593.html) |
+| 2025-04-15     | India launches auction of three coal bed methane blocks                                     | The country has initiated an auction for three coal bed methane blocks and signed contracts for exploration of various oil and gas blocks as part of efforts to boost domestic output, involving ONGC and Oil India. | [Reuters](https://finance.yahoo.com/news/india-launches-auction-three-coal-153245168.html) |
+| 2025-02-25     | India's benchmarks settle little changed ahead of holiday                                    | The benchmark indexes in India ended largely unchanged after five days of losses, as investors were cautious ahead of a local holiday and monthly derivatives expiry.                                                | [Reuters](https://finance.yahoo.com/news/indian-benchmarks-likely-open-flat-024948965.html) |
+
+In summary, ONGC is actively working towards establishing a trading unit, while also engaging in ongoing oil and gas exploration initiatives. Market fluctuations show stability with stock prices holding despite some recent losses in broader benchmarks.

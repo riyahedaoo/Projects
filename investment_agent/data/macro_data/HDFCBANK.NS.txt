@@ -1,0 +1,33 @@
+Here's the latest macro update for HDFC Bank Limited (HDFCBANK.NS):
+
+### Current Stock Price
+- **Price:** ₹972.30
+
+### Company Overview
+- **Company Name:** HDFC Bank Limited
+- **Sector:** Financial Services
+- **Industry:** Banks - Regional
+- **Market Cap:** ₹14.93 Trillion
+- **P/E Ratio:** 10.09
+- **P/B Ratio:** 2.74
+- **Dividend Yield:** 1.13%
+- **EPS:** ₹43.71
+- **Beta:** 0.623
+- **52 Week High:** ₹1,018.85
+- **52 Week Low:** ₹806.50
+
+### Recent Income Statements
+| Item                                            | Latest Data (₹)      |  Previous Year (₹) |
+|-------------------------------------------------|----------------------|---------------------|
+| **Net Income From Continuing Operations**        | 673,508,300,000      | 622,656,600,000     |
+| **Net Interest Income**                          | 1,404,485,600,000    | 1,248,003,400,000   |
+| **Total Revenue**                                | 2,371,508,200,000    | 1,986,934,300,000   |
+| **Basic EPS**                                    | 88.30                | 88.66               |
+| **Diluted EPS**                                  | 87.93                | 88.31               |
+| **Salaries and Wages**                           | 299,251,700,000      | 288,776,000,000     |
+| **Depreciation and Amortization**                | 63,021,300,000       | 52,348,300,000      |
+
+### Summary
+HDFC Bank Limited is performing well with a current share price of ₹972.30. The company has shown a growth in net income from both continuing operations and total revenue for the period when compared to the previous year. It maintains a solid market capitalization and good profitability indicators, reflecting a strong position in the financial services sector. The year-over-year growth in income statements demonstrates resilience and effective management, making it an attractive option for investors.
+
+This summary encapsulates the latest financial health and market position of HDFC Bank.

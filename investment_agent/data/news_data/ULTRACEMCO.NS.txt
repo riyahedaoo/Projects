@@ -1,0 +1,16 @@
+Here's the latest stock update and market data for ULTRACEMCO.NS (UltraTech Cement):
+
+### Current Stock Price
+| Symbol          | Stock Price  |
+|-----------------|--------------|
+| ULTRACEMCO.NS   | ₹12,604.00   |
+
+### Latest Company News
+| Date                   | Title                                                                               | Summary                                                                                                                                                                                                                                                                                                           | Source               |
+|------------------------|-------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|
+| July 21, 2025          | Higher cement prices help India's UltraTech beat earnings estimates                 | UltraTech Cement, India's largest cement maker, posted first-quarter earnings above expectations driven by a 2% rise in cement prices. Consolidated net profit reached ₹22.26 billion, exceeding analyst forecasts.                                                                                               | [Reuters](https://www.reuters.com/) |
+| April 29, 2025         | UltraTech Cement Ltd (BOM:532538) Q4 2025 Earnings Call Highlights: Strong Volume Growth and ... | UltraTech Cement reported strong operational performance and ambitious expansion plans amid short-term market and cost challenges.                                                                                                                                                                            | [GuruFocus.com](http://www.gurufocus.com/) |
+| August 14, 2025        | India's JSW Cement gains 4% in debut with a $2.38 billion valuation                | JSW Cement's market debut shows optimism in the cement sector propelled by infrastructure and housing demand in India. The company's growth prospects are bolstered by its relationship with the JSW Group, enhancing its access to raw materials and brand strength.                                                     | [Reuters](https://www.reuters.com/) |
+
+### Summary
+UltraTech Cement is currently trading at ₹12,604.00. Recent reports highlight that the company beat earnings estimates due to rising cement prices and is showing strong operational performance and expansion ambitions despite facing market pressures. The overall outlook for the cement sector in India remains positive, driven by infrastructure demands.

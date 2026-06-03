@@ -1,0 +1,44 @@
+Here is the latest macro update for **Infosys Limited (INFY.NS)** summarized in a string-storable format:
+
+```
+Current Stock Price: ₹1,525.8
+
+Company Overview:
+- Company Name: Infosys Limited
+- Sector: Technology
+- Industry: Information Technology Services
+- Market Cap: ₹6,324.85 billion
+- P/E Ratio: 21.10
+- P/B Ratio: 571.46
+- Dividend Yield: 4.12%
+- EPS: ₹67.3
+- Beta: 0.348
+- 52 Week High: ₹2,006.45
+- 52 Week Low: ₹1,307.00
+
+Income Statement Highlights (Latest Quarter):
+- Total Revenue: ₹19,277,000,000
+- Gross Profit: ₹5,872,000,000
+- Operating Income: ₹4,077,000,000
+- EBITDA: ₹5,065,000,000
+- Net Income: ₹3,158,000,000
+- Diluted EPS: ₹0.76
+- Total Expenses: ₹15,200,000,000
+- Tax Provision: ₹1,285,000,000
+
+Performance Summary (Last 4 Quarters):
+- [Q2 FY2024] 
+  - Total Revenue: ₹19,277,000,000
+  - Net Income: ₹3,158,000,000
+- [Q1 FY2024]
+  - Total Revenue: ₹18,562,000,000
+  - Net Income: ₹3,167,000,000
+- [Q4 FY2023]
+  - Total Revenue: ₹18,212,000,000
+  - Net Income: ₹2,981,000,000
+- [Q3 FY2023]
+  - Total Revenue: ₹16,311,000,000
+  - Net Income: ₹2,963,000,000
+```
+
+This summary provides a quick glance at Infosys's current market performance and income status, highlighting key financial metrics and comparative performance.

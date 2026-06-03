@@ -1,0 +1,35 @@
+Here's the latest macro update data for Kotak Mahindra Bank (KOTAKBANK.NS):
+
+### Current Stock Price
+| Metric               | Value      |
+|----------------------|------------|
+| Stock Price          | ₹1966.00   |
+
+### Company Fundamentals
+| Metric               | Value                   |
+|----------------------|-------------------------|
+| Company Name         | Kotak Mahindra Bank Ltd |
+| Sector               | Financial Services       |
+| Industry             | Banks - Regional        |
+| Market Cap           | ₹3.91 Trillion          |
+| P/E Ratio            | 17.28                   |
+| P/B Ratio            | 2.48                    |
+| Dividend Yield       | 0.13%                   |
+| EPS                  | ₹96.32                  |
+| Beta                 | 0.378                   |
+| 52-Week High         | ₹2301.90                |
+| 52-Week Low          | ₹1679.05                |
+
+### Income Statements Summary
+| Metric                               | Latest Quarter (Q4 2022) | Previous Quarter (Q3 2022) |
+|--------------------------------------|---------------------------|-----------------------------|
+| Total Revenue                        | ₹762.85 Billion           | ₹696.70 Billion             |
+| Net Interest Income                  | ₹373.94 Billion           | ₹336.69 Billion             |
+| Total Unusual Items                 | ₹458.05 Million           | ₹71.38 Million              |
+| Net Income from Continuing Operations | ₹221.26 Billion           | ₹182.13 Billion             |
+| Basic EPS                            | ₹111.29                   | ₹91.45                      |
+| Basic Average Shares                 | 1.99 Billion              | 1.99 Billion                |
+
+**Summary**: Kotak Mahindra Bank's stock is currently priced at ₹1966.00 with a market capitalization of ₹3.91 trillion. The bank operates in the financial services sector, specifically in regional banking. It has a P/E ratio of 17.28 and a dividend yield of 0.13%. In the latest quarter, the bank saw a total revenue of ₹762.85 billion and net income from continuing operations of ₹221.26 billion, alongside an EPS of ₹111.29. 
+
+This data provides a snapshot of Kotak Mahindra Bank's performance and overall financial health in the current market context.

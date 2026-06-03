@@ -1,0 +1,19 @@
+Here is the latest stock update and news for ITC.NS:
+
+### Current Stock Price
+| Symbol   | Stock Price |
+|---------|-------------|
+| ITC.NS  | ₹403.35     |
+
+### Latest Company News
+| Title                                                      | Summary                                                                                   | Publication Date        | Source                                 | Link                                                                                     |
+|------------------------------------------------------------|-------------------------------------------------------------------------------------------|-------------------------|----------------------------------------|------------------------------------------------------------------------------------------|
+| Stocks to watch this week: Broadcom, Lululemon, etc.      | Earnings preview of key companies reporting in the coming week.                          | 2025-05-30              | Yahoo Finance UK                     | [Read More](https://finance.yahoo.com/news/broadcom-lululemon-british-american-tobacco-dr-martens-remy-cointreau-stocks-to-watch-115059934.html)  |
+| ITC announces effective date for its hotel business demerger | Shareholders supported the demerger, which is set to take effect soon.                  | 2024-12-18              | Hotel Management Network              | [Read More](https://finance.yahoo.com/news/itc-announces-effective-date-hotel-154217236.html)  |
+| ITC to acquire stake in EIH and HLV from Russell Credit   | ITC's stake in EIH will increase to 16.13%, and in HLV to 8.11% following this acquisition. | 2024-10-25              | Hotel Management Network              | [Read More](https://finance.yahoo.com/news/itc-acquire-stake-eih-hlv-120002615.html)   |
+
+### Summary
+- The current stock price of ITC.NS is ₹403.35.
+- Recent news highlights include a significant acquisition, a hotel business demerger, and a stock watch list for other major companies.
+
+This summary presents the latest activities concerning ITC.NS, indicating its strategic moves in the market.

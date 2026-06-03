@@ -1,0 +1,36 @@
+Here is a summary of the latest macro update data for **Larsen & Toubro Limited (LT.NS)**:
+
+### Current Stock Price
+- **Price**: ₹3552.00
+
+### Company Overview
+- **Company Name**: Larsen & Toubro Limited
+- **Sector**: Industrials
+- **Industry**: Engineering & Construction
+- **Market Capitalization**: ₹4,885,278,883,840
+- **PE Ratio**: 34.02
+- **PB Ratio**: 5.00
+- **Dividend Yield**: 0.96%
+- **EPS (Earnings Per Share)**: ₹115.45
+- **Beta**: 0.497
+- **52 Week High**: ₹3963.50
+- **52 Week Low**: ₹2965.30
+
+### Recent Income Statements
+| Metric                                     | Latest Period (₹)              |
+|--------------------------------------------|---------------------------------|
+| **Total Revenue**                          | 2,542,086,500,000               |
+| **Gross Profit**                           | 830,397,600,000                 |
+| **EBITDA**                                 | 310,078,500,000                 |
+| **Net Income from Continuing Operations**  | 150,371,100,000                 |
+| **Normalized Income**                      | 170,176,515,370                 |
+| **Diluted EPS**                            | ₹109.28                          |
+| **Total Expenses**                         | 2,276,962,600,000               |
+| **Operating Income**                       | 265,123,900,000                 |
+| **Diluted Average Shares**                 | 1,376,040,006                   |
+
+### Recent Trends
+- **Net Income** has shown a strong performance, reporting ₹150.37 billion in the latest period, an indication of robust profitability.
+- **Revenue Growth** is substantial, reflecting a healthy demand for services rendered by the company in the engineering and construction sector.
+
+This data indicates that Larsen & Toubro Limited is in a strong financial position with stable earnings and an attractive market presence.

@@ -1,0 +1,22 @@
+Here are the latest stock and market news updates for HCLTECH.NS:
+
+### Current Stock Price
+| Symbol       | Current Price (INR) |
+|-------------|----------------------|
+| HCLTECH.NS  | 1489.30              |
+
+### Latest News Summary
+1. **Advanced Micro Devices Partnered With HCLTech**  
+   - **Date**: August 7, 2025  
+   - **Summary**: AMD has formed a strategic partnership with HCLTech to bolster enterprise digital transformation globally. The collaboration aims to develop a strong digital ecosystem focused on AI. ([Read More](https://finance.yahoo.com/news/advanced-micro-devices-amd-partnered-021921567.html))
+
+2. **India's Equity Benchmarks Decline**  
+   - **Date**: July 18, 2025  
+   - **Summary**: India's equity benchmarks fell recently, marking their third consecutive weekly loss. This downturn is attributed to weak earnings from significant financial and IT companies. The Nifty 50 index fell by 0.57%. ([Read More](https://sg.finance.yahoo.com/news/indias-equity-benchmarks-open-higher-024010175.html))
+
+3. **HCLTech Slides on Lower Annual Operating Margin Forecast**  
+   - **Date**: July 15, 2025  
+   - **Summary**: HCLTech experienced a decline in its stock price after it adjusted its operating margin forecast for fiscal 2026 to 17%-18%, down from an earlier projection of 18%-19%. Several brokerages lowered their price targets following this news. ([Read More](https://finance.yahoo.com/news/indias-hcltech-slides-lower-operating-042342492.html))
+
+### Summary
+HCLTech's recent stock performance indicates downward pressure following negative sentiment in the broader Indian market, particularly within the IT sector. The partnership with AMD may counterbalance some of this downturn by enhancing their digital offerings, but concerns remain regarding margin forecasts and market conditions.

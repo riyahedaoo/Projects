@@ -1,0 +1,47 @@
+Here is the latest market data and analysis for Axis Bank Limited (AXISBANK.NS):
+
+### Current Stock Price
+| Stock Symbol   | Current Price (INR) |
+|----------------|---------------------|
+| AXISBANK.NS    | 1051.0              |
+
+### Analyst Recommendations
+| Period        | Strong Buy | Buy | Hold | Sell | Strong Sell |
+|---------------|------------|-----|------|------|-------------|
+| 0m            | 8          | 25  | 8    | 0    | 0           |
+| -1m           | 8          | 27  | 8    | 0    | 0           |
+| -2m           | 9          | 27  | 7    | 0    | 0           |
+| -3m           | 10         | 26  | 7    | 0    | 0           |
+
+**Summary of Analyst Recommendations:**
+- Over the most recent months, analysts have maintained a consistently positive outlook on Axis Bank with a majority recommending "Strong Buy" and "Buy".
+- There are no "Sell" or "Strong Sell" recommendations.
+
+### Stock Fundamentals
+| Fundamental Metric     | Value                      |
+|------------------------|----------------------------|
+| Company Name           | Axis Bank Limited          |
+| Sector                 | Financial Services          |
+| Industry               | Banks - Regional           |
+| Market Capitalization   | ₹3.26 Trillion             |
+| Price-to-Earnings (P/E)| 10.51                      |
+| Price-to-Book (P/B)    | 1.68                       |
+| Dividend Yield         | 10%                        |
+| Earnings Per Share (EPS)| ₹89.57                    |
+| Beta                   | 0.476                      |
+| 52-Week High           | ₹1281.65                   |
+| 52-Week Low            | ₹933.50                    |
+
+### Recent Income Statements (Summary)
+| Fiscal Year | Total Revenue (₹) | Net Income (₹)   | Diluted EPS (₹) | Basic EPS (₹)  |
+|-------------|--------------------|-------------------|------------------|-----------------|
+| 2023        | 848.91 Billion      | 280.55 Billion     | 90.18            | 90.72           |
+| 2022        | 766.03 Billion      | 263.86 Billion     | 85.01            | 85.62           |
+| 2021        | 624.16 Billion      | 108.18 Billion     | 35.04            | 35.20           |
+| 2020        | 511.98 Billion      | 141.19 Billion     | 45.91            | 46.04           |
+
+**Summary of Income Statements:**
+- For the fiscal year 2023, Axis Bank reported total revenue of ₹848.91 billion and a net income of ₹280.55 billion, with diluted EPS at ₹90.18.
+- There has been consistent growth in total revenue and net income over the recent fiscal years.
+
+This information provides a comprehensive overview of Axis Bank's current market position, analyst outlook, and financial performance.

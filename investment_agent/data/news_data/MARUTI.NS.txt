@@ -1,0 +1,19 @@
+Here's the summary of the latest stock update and market data for **Maruti Suzuki (MARUTI.NS)**:
+
+### Current Stock Price
+| Symbol       | Price (INR) |
+|-------------|-------------|
+| MARUTI.NS   | 14,720.00   |
+
+### Latest News Articles
+| Title                                                                                                          | Summary                                                                                                               | Publication Date         | Source          |
+|----------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|--------------------------|-----------------|
+| [Suzuki to invest US$8bn in India by 2030](https://www.just-auto.com/news/suzuki-to-invest-us8bn-in-india-by-2030/) | Aims to double annual production capacity to four million units.                                                     | August 27, 2025         | Just Auto       |
+| [Suzuki to invest $8bn in India by 2030](https://www.investmentmonitor.ai/news/suzuki-to-invest-us8bn-in-india-by-2030/) | Aims to double annual production capacity to four million units.                                                     | August 27, 2025         | Investment Monitor |
+| [Suzuki Motor to invest $8 billion in India, begins first EV production](https://finance.yahoo.com/news/suzuki-motor-invest-8-billion-064158043.html) | Suzuki will invest 700 billion rupees ($8 billion) in India over the next five to six years and will produce EVs. | August 26, 2025         | Reuters         |
+
+### Summary
+- The current stock price of Maruti Suzuki is **INR 14,720.00**.
+- Maruti Suzuki is witnessing significant investment from its parent company Suzuki, which plans to invest **$8 billion** in India by 2030 to enhance production capabilities, especially in electric vehicles. This investment aims to double its annual production capacity. 
+
+This information encapsulates the current market situation and recent developments surrounding Maruti Suzuki.
